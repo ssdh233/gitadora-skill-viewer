@@ -23,9 +23,7 @@
         "imgDesc2": "Paste the script on the URL input",
         "currentVersion": "For current version: ",
         "currentVersionDesc": "(This script is always getting data from the latest version. No need to update the script when next version comes)",
-        "oldVersion": "Scripts for older versions",
-        "secondVersionDesc": "(Only if you want to upload GALAXY WAVE data)",
-        "dragHint": "On PC, you can also just drag the <b>GSV</b> button next to the script to your bookmarks bar."
+        "oldVersion": "Scripts for older versions"
       },
       "step2": {
         "desc": "2.<b>Log in to the GITADORA official site (<a>p.eagate.573.jp</a>)</b>, then click the bookmark you added",

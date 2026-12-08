@@ -23,9 +23,7 @@
         "imgDesc2": "把代码粘贴到URL这里",
         "currentVersion": "当前版本",
         "currentVersionDesc": "(这个代码一直对应最新版本，即使换代也不用来更新代码)",
-        "oldVersion": "更早版本的代码",
-        "secondVersionDesc": "（仅在需要上传GALAXY WAVE的数据时使用）",
-        "dragHint": "电脑上也可以直接把代码右边的<b>GSV</b>按钮拖到书签栏来添加书签。"
+        "oldVersion": "更早版本的代码"
       },
       "step2": {
         "desc": "2.<b>在Gitadora官方网站（<a>p.eagate.573.jp</a>）上保持登录状态的时候</b>，点击刚才登录的书签",

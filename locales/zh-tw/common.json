@@ -23,9 +23,7 @@
         "imgDesc2": "把程式碼貼到網址欄",
         "currentVersion": "目前版本",
         "currentVersionDesc": "(這段程式碼會一直對應最新版本，改版時也不需要更新書籤)",
-        "oldVersion": "更早版本的程式碼",
-        "secondVersionDesc": "（僅在需要上傳GALAXY WAVE的資料時使用）",
-        "dragHint": "電腦上也可以直接把程式碼右邊的<b>GSV</b>按鈕拖曳到書籤列來加入書籤。"
+        "oldVersion": "更早版本的程式碼"
       },
       "step2": {
         "desc": "2.<b>在GITADORA官方網站（<a>p.eagate.573.jp</a>）保持登入狀態時</b>，點擊剛才加入的書籤",

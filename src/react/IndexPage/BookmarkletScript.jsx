@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import styled from "styled-components";
 import Select from "@material-ui/core/Select";
 import MenuItem from "@material-ui/core/MenuItem";
@@ -27,10 +27,6 @@ function BookmarkletScript() {
 
   return (
     <>
-      <DragHint>
-        <FormattedMessage id="how.upload.step1.dragHint" values={{ b: content => <b>{content}</b> }} />
-      </DragHint>
-
       <div>
         <FormattedMessage id="how.upload.step1.currentVersion" />
         {" " + VERSION_NAME[CURRENT_VERSION] + " "}
@@ -39,20 +35,11 @@ function BookmarkletScript() {
         </Desc>
       </div>
 
-      <ScriptBox script={latestScript} name="GSV" onCopy={() => setSnackbarOpen(true)} />
+      <ScriptBox script={latestScript} onCopy={() => setSnackbarOpen(true)} />
 
-      <div>
-        {VERSION_NAME[CURRENT_VERSION_2] + " "}
-        <Desc>
-          <FormattedMessage id="how.upload.step1.secondVersionDesc" />
-        </Desc>
-      </div>
+      <div>{VERSION_NAME[CURRENT_VERSION_2]}</div>
 
-      <ScriptBox
-        script={latestScript2}
-        name={"GSV " + VERSION_NAME[CURRENT_VERSION_2]}
-        onCopy={() => setSnackbarOpen(true)}
-      />
+      <ScriptBox script={latestScript2} onCopy={() => setSnackbarOpen(true)} />
 
       <OldVersions>
         <summary>
@@ -75,7 +62,7 @@ function BookmarkletScript() {
           </MuiSelect>
         </div>
 
-        <ScriptBox script={versionScript} name={"GSV " + VERSION_NAME[select]} onCopy={() => setSnackbarOpen(true)} />
+        <ScriptBox script={versionScript} onCopy={() => setSnackbarOpen(true)} />
       </OldVersions>
 
       <MuiSnackbar
@@ -94,21 +81,10 @@ function BookmarkletScript() {
   );
 }
 
-function ScriptBox({ script, name, onCopy }) {
-  const linkRef = useRef(null);
-
-  // React warns on javascript: URLs in JSX, so the href is set after mount.
-  // Dragging this link to the bookmarks bar registers the script, named after the link text.
-  useEffect(() => {
-    if (linkRef.current) linkRef.current.setAttribute("href", script);
-  }, [script]);
-
+function ScriptBox({ script, onCopy }) {
   return (
     <ScriptDiv>
       <span>{script}</span>
-      <DragLink ref={linkRef} onClick={event => event.preventDefault()} title={name}>
-        {name}
-      </DragLink>
       <MuiIconButton
         onClick={() => {
           navigator.clipboard.writeText(script);
@@ -177,32 +153,6 @@ const Desc = styled.span`
 
   @media (max-width: 742px) {
     font-size: 12px;
-  }
-`;
-
-const DragLink = styled.a`
-  align-self: center;
-  flex-shrink: 0;
-  margin-left: 12px;
-  padding: 4px 10px;
-  border-radius: 4px;
-  border: 1px dashed ${({ theme }) => theme.link};
-  color: ${({ theme }) => theme.link};
-  font-size: 12px;
-  white-space: nowrap;
-  text-decoration: none;
-  cursor: grab;
-
-  @media (max-width: 742px) {
-    display: none;
-  }
-`;
-
-const DragHint = styled.p`
-  font-size: 14px;
-
-  @media (max-width: 742px) {
-    display: none;
   }
 `;
 
