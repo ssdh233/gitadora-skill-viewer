@@ -9,7 +9,6 @@ const FETCH_SERVER_INFO = gql`
     serverInfo {
       appVersion
       runtime
-      commit
     }
   }
 `;

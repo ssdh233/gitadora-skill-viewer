@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet";
 
 function VersionPage({ serverInfo }) {
   if (!serverInfo) return null;
-  const { appVersion, runtime, commit } = serverInfo;
+  const { appVersion, runtime } = serverInfo;
   return (
     <>
       <Helmet>
@@ -16,15 +16,23 @@ function VersionPage({ serverInfo }) {
         <tbody>
           <tr>
             <th>Version</th>
-            <td>{appVersion}</td>
+            <td>
+              {/^[0-9a-f]{7}$/.test(appVersion) ? (
+                <a
+                  href={`https://github.com/ssdh233/gitadora-skill-viewer/commit/${appVersion}`}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  {appVersion}
+                </a>
+              ) : (
+                appVersion
+              )}
+            </td>
           </tr>
           <tr>
             <th>Runtime</th>
             <td>{runtime}</td>
-          </tr>
-          <tr>
-            <th>Commit</th>
-            <td>{commit ? commit.slice(0, 7) : "-"}</td>
           </tr>
         </tbody>
       </Table>

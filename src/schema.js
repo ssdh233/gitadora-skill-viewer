@@ -108,7 +108,6 @@ const typeDefs = gql`
   type ServerInfo {
     appVersion: String
     runtime: String
-    commit: String
   }
 
   type Error {

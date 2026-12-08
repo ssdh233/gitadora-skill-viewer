@@ -128,10 +128,7 @@ module.exports = {
     serverInfo: () => ({
       appVersion: APP_VERSION,
       // RUNTIME is set in deploy/docker-compose.yml; Heroku always sets DYNO
-      runtime: process.env.RUNTIME || (process.env.DYNO ? "heroku" : "unknown"),
-      // IMAGE_TAG: git sha written by the EC2 deploy workflow.
-      // HEROKU_SLUG_COMMIT: only with Heroku's runtime-dyno-metadata enabled
-      commit: process.env.IMAGE_TAG || process.env.HEROKU_SLUG_COMMIT || null
+      runtime: process.env.RUNTIME || (process.env.DYNO ? "heroku" : "unknown")
     })
   },
   Mutation: {

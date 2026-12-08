@@ -47,6 +47,9 @@ jobs:
         with:
           context: .
           push: true
+          # shown as the app version (appVersion.js); .git is not in the build context
+          build-args: |
+            GIT_COMMIT=${{ github.sha }}
           tags: |
             ${{ env.IMAGE }}:${{ github.sha }}
             ${{ env.IMAGE }}:latest
