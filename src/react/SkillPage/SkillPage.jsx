@@ -121,10 +121,14 @@ function SkillPage(props) {
           </tbody>
         </ProfileTable>
         <ShareButtons
-          shareText={`${title} ${skillPoint}`}
+          // with the total gain when compared with a saved skill (?c=), like og:title
+          shareText={`${title} ${skillPoint}${skillPointDiff ? ` (${skillPointDiff}↑)` : ""}`}
           fileName={`gsv_${version}_${playerId}_${type}.png`}
+          // the image changes with the comparison (?c=) while the rest stays the same
+          compareKey={(props.location && props.location.search) || ""}
           imageParams={{
             versionName: fullVersionName,
+            compared: Boolean(props.hasComparedSkill),
             type,
             playerName,
             skill,

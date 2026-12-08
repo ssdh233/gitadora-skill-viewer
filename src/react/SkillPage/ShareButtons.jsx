@@ -42,7 +42,7 @@ function canCopyImage() {
   );
 }
 
-function ShareButtons({ shareText, fileName, imageParams }) {
+function ShareButtons({ shareText, fileName, imageParams, compareKey = "" }) {
   const [open, setOpen] = useState(false);
   const [directShare, setDirectShare] = useState(false);
   const [image, setImage] = useState(null); // { key, url, blob, file }
@@ -58,7 +58,8 @@ function ShareButtons({ shareText, fileName, imageParams }) {
   const renderImage = theme => loadFonts().then(() => canvasToBlob(renderSkillImage({ ...imageParams, theme })));
 
   // Changes when the page shows another player / part / language / theme
-  const keyFor = theme => `${fileName}|${imageParams.updateDate}|${shareText}|${imageParams.labels.song}|${theme}`;
+  const keyFor = theme =>
+    `${fileName}|${imageParams.updateDate}|${shareText}|${imageParams.labels.song}|${compareKey}|${theme}`;
   const imageKey = keyFor(imageTheme);
   const ready = image && image.key === imageKey ? image : null;
 

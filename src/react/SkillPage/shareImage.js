@@ -13,6 +13,7 @@ const TH_HEIGHT = 26;
 const ROW_HEIGHT = 26;
 const ROW_GAP = 3;
 const MAX_ROWS = 25;
+const COMPARE_WIDTH = 46;
 
 const DIFFS = ["BAS", "ADV", "EXT", "MAS"];
 const DEFAULT_LABELS = { song: "SONG", level: "LEVEL", achieve: "ACHIEVE", skill: "SKILL" };
@@ -225,7 +226,11 @@ function drawHeader(ctx, { versionName, type, playerName, skillPoint, hotPoint, 
   });
 }
 
-function drawTable(ctx, { caption, point, data, type, labels, palette }, left, top, width, rows) {
+function drawTable(ctx, { caption, point, data, type, labels, palette, compared }, left, top, fullWidth, rows) {
+  // Compared with a saved skill (?c=): like the page, a column outside the rows
+  // on the right with how much each song went up ("9.04↑" / "New!")
+  const compareWidth = compared ? COMPARE_WIDTH : 0;
+  const width = fullWidth - compareWidth;
   const cols = { no: 28, level: type === "g" ? 94 : 76, rate: 70, skill: 62 };
   // Every label the level cell may show; the widest sets its space (see drawPair)
   const diffLabels = DIFFS.flatMap(diff => (type === "g" ? [`${diff}-G`, `${diff}-B`] : [diff]));
@@ -240,7 +245,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
   ctx.fillText(caption, left + 2, y + 13);
   if (point !== undefined) {
     ctx.textAlign = "right";
-    ctx.fillText(point, left + width - 2, y + 13);
+    ctx.fillText(point, left + fullWidth - 2, y + 13);
   }
   y += CAPTION_HEIGHT;
 
@@ -314,6 +319,13 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
       ctx.textAlign = "right";
       ctx.fillText(Number(item.skill_value).toFixed(2), cellX + cols.skill - 8, mid);
 
+      if (compared && item.compare) {
+        ctx.font = font(12);
+        ctx.fillStyle = palette.heading;
+        ctx.textAlign = "left";
+        ctx.fillText(item.compare, left + width + 4, mid);
+      }
+
       y += ROW_HEIGHT + ROW_GAP;
     });
 }
@@ -329,6 +341,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
  * @param {string} p.updateDate
  * @param {{song, level, achieve, skill}} [p.labels]  table headers in the page's language
  * @param {"dark"|"light"} [p.theme]  follows the site's theme
+ * @param {boolean} [p.compared]  compared with a saved skill: items carry `compare`
  */
 export function renderSkillImage({
   versionName,
@@ -337,7 +350,8 @@ export function renderSkillImage({
   skill,
   updateDate,
   labels = DEFAULT_LABELS,
-  theme = "dark"
+  theme = "dark",
+  compared = false
 }) {
   const palette = PALETTES[theme] || PALETTES.dark;
   const hotData = (skill.hot && skill.hot.data) || [];
@@ -371,10 +385,17 @@ export function renderSkillImage({
   let y = PADDING + HEADER_HEIGHT;
   const columnWidth = (WIDTH - PADDING * 2 - COLUMN_GAP) / 2;
   const label = type === "g" ? "GUITAR" : "DRUM";
-  drawTable(ctx, { caption: `${label} HOT`, data: hotData, type, labels, palette }, PADDING, y, columnWidth, rows);
   drawTable(
     ctx,
-    { caption: `${label} OTHER`, data: otherData, type, labels, palette },
+    { caption: `${label} HOT`, data: hotData, type, labels, palette, compared },
+    PADDING,
+    y,
+    columnWidth,
+    rows
+  );
+  drawTable(
+    ctx,
+    { caption: `${label} OTHER`, data: otherData, type, labels, palette, compared },
     PADDING + columnWidth + COLUMN_GAP,
     y,
     columnWidth,
