@@ -52,7 +52,7 @@ function SharedSongsPageContainer(props) {
 
     // eslint-disable-next-line no-unused-vars
     var disqus_config = function() {
-      this.page.url = `http://gsv.fun/${locale}${url.substring(3)}`;
+      this.page.url = `http://gsv.fun/${locale}${url.substring(locale.length + 1)}`;
       this.page.identifier = "sharedSongs - " + type;
     };
 

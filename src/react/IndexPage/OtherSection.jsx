@@ -141,7 +141,9 @@ function OtherSection(props) {
         {"★"}
         <FormattedMessage id="other.voice.title" />
         {"："}
-        <Link to={`${locale}/uservoice`}>User Voice</Link>
+        <a href="https://x.com/gsvfunsite" target="_blank" rel="noreferrer noopener">
+          X (@gsvfunsite)
+        </a>
       </p>
       <p>
         <FormattedMessage id="other.voice.desc1" />

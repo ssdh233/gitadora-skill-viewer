@@ -1,0 +1,154 @@
+{
+  "title": "Gitadora Skill Viewer - 分享你的Skill",
+  "home": "首頁",
+  "kasegiSong": "賺分曲排行",
+  "lang": "語言",
+  "intro": {
+    "title": "這是什麼？",
+    "desc": "一個從KONAMI官方網站取得skill資料，用來記錄skill的進度、並與其他玩家分享skill表的網站。",
+    "info": {
+      "title": "公告",
+      "content0": "已支援新版本GALAXY WAVE DELTA。",
+      "content2": "gsv.fun開設了<a href='https://twitter.com/gsvfunsite' target='_blank'>Twitter帳號</a>，歡迎追蹤！"
+    }
+  },
+  "how": {
+    "title": "使用方法",
+    "upload": {
+      "title": "上傳skill資料",
+      "step1": {
+        "desc": "1.將下面的程式碼加入瀏覽器的書籤",
+        "remark": "※部分瀏覽器（例如Safari、手機版Chrome）無法直接新增書籤。這時可以先將任意網站加入書籤，再編輯該書籤，把網址欄的內容換成下面的程式碼即可。",
+        "imgDesc1": "書籤名稱可以隨意填寫",
+        "imgDesc2": "把程式碼貼到網址欄",
+        "currentVersion": "目前版本",
+        "currentVersionDesc": "(這段程式碼會一直對應最新版本，改版時也不需要更新書籤)",
+        "oldVersion": "舊版本"
+      },
+      "step2": {
+        "desc": "2.<b>在KONAMI官方網站保持登入狀態時</b>，點擊剛才加入的書籤",
+        "imgDesc1": "確認目前在KONAMI的官方網站上",
+        "imgDesc2": "登入後點擊這個書籤",
+        "androidWorkaround": "如果點擊書籤後沒有反應，可能是裝置不支援從書籤執行程式碼（Android裝置較常發生）。這時可以嘗試以下方法<steps>123</steps>",
+        "androidWorkaroundStep1": "複製上面的程式碼",
+        "androidWorkaroundStep2": "前往GITADORA官方網站，把程式碼貼到網址列",
+        "androidWorkaroundStep3": "貼上後，在網址列的最前面加上<code>javascript:</code> <question>?</question>",
+        "androidWorkaroundStep4": "按下Enter鍵執行程式碼",
+        "androidWorkaroundDesc": "大部分瀏覽器在貼到網址列時會自動刪除開頭的<code>javascript:</code>，所以需要手動重新輸入。如果貼上後<code>javascript:</code>仍然存在，請略過這個步驟。"
+      },
+      "step3": {
+        "desc": "3.等待約5～10秒後，就會自動跳轉到skill表的頁面。<b>請記下跳轉後的網址（可以用來分享你的skill表）</b>",
+        "imgDesc1": "這個網址可以用來分享你的skill表"
+      }
+    }
+  },
+  "desc": {
+    "title": "注意事項",
+    "1st": "1.只要具備一定程度的專業知識，<strong>就有辦法竄改skill資料</strong>。因此無法保證本網站上的資料皆為真實，也無法保證上傳過的資料不會被他人竄改（使用了儲存skill表功能的資料除外）。",
+    "2nd": "2.本網站與以往大家常用的skill simulator不同，沒有手動修改skill的功能。"
+  },
+  "other": {
+    "title": "其他",
+    "code": {
+      "title": "原始碼"
+    },
+    "voice": {
+      "title": "意見與建議",
+      "desc1": "如果有任何意見或發現bug，歡迎在X上聯絡@gsvfunsite！"
+    },
+    "browser": {
+      "title": "推薦瀏覽器"
+    },
+    "oldLinks": {
+      "title": "舊連結",
+      "oldList": "舊版本的玩家列表"
+    }
+  },
+  "snackbar": {
+    "message": "要前往{name}的skill表頁面嗎？",
+    "yes": "好",
+    "no": "不用"
+  },
+  "list": {
+    "title": "玩家列表",
+    "searchPlaceholder": "搜尋玩家名稱"
+  },
+  "kasegi": {
+    "title": "賺分曲排行",
+    "desc": "GITADORA {type} {scope}玩家的賺分曲排行。",
+    "songname": "曲名",
+    "level": "等級",
+    "percent": "%",
+    "averageskill": "平均",
+    "averageplayerskill": "玩家平均",
+    "compare": "比較",
+    "compareSkill": "{name}的skill表",
+    "compareTitle": "正在與{compareSkill}比較",
+    "scope": {
+      "3000": "綠名",
+      "3500": "綠名",
+      "4000": "藍名",
+      "4500": "藍名",
+      "5000": "紫名",
+      "5500": "紫名",
+      "6000": "紅名",
+      "6500": "紅名",
+      "7000": "銅名",
+      "7500": "銀名",
+      "8000": "金名",
+      "8500": "虹名",
+      "9000": "虹名"
+    },
+    "old": "賺分曲排行(以500分為區間)"
+  },
+  "skill": {
+    "title": "{name}的{type} skill表",
+    "aboutGsv": "關於gsv.fun",
+    "compareWithKasegi": "與{scope}的賺分曲比較",
+    "saveSkill": "儲存目前的skill表",
+    "alreadySaved": "這個skill表已經儲存過了。",
+    "savedList": "過去的紀錄",
+    "latestSkill": "查看{name}最新的skill表",
+    "compareWithPlayer": "與自己({name})比較",
+    "comparingWith": "正在與{something}比較...",
+    "rivalSkill": "{name}的skill表({point})",
+    "cancel": "取消",
+    "compareWith1": "與",
+    "compareWith2": "比較",
+    "skillId": "skill id",
+    "skillIdDesc": "skill id是skill表網址中的數字。例如http://gsv.fun/zh-tw/exchain/<b>1234</b>/d的skill id是1234。",
+    "skillIdOk": "確定",
+    "songName": "曲名",
+    "level": "等級",
+    "achieve": "達成率",
+    "skillPoint": "skill",
+    "shareOnX": "分享到X",
+    "shareDialogCopying": "正在複製圖片...",
+    "shareDialogCopied": "圖片已複製。開啟X的發文頁面，在輸入框中按下 Ctrl+V（Mac 為 ⌘+V）即可貼上圖片。",
+    "shareDialogNoCopy": "此瀏覽器無法複製圖片。請先儲存圖片，再到X的發文頁面中附加。",
+    "shareDialogCancel": "取消",
+    "shareDialogSave": "儲存圖片",
+    "shareDialogOpenX": "開啟X",
+    "shareImageError": "無法產生圖片"
+  },
+  "sharedSongs": {
+    "title": "解禁曲分享",
+    "desc": "本頁面為GITADORA官方的「推薦給好友（フレンドにオススメ）」功能提供搜尋平台，讓你能遊玩尚未解禁的歌曲。",
+    "noResults": "找不到這首歌。試試在下面的留言板徵求吧～",
+    "forum": "留言板",
+    "forumDesc": "可以在這裡徵求願意分享歌曲的玩家",
+    "howToUse": {
+      "title": "使用方法",
+      "step1": "<strong>先選擇機種</strong>，再用曲名搜尋想要的歌曲",
+      "step2": "在官方網站的<a>フレンド編集</a>頁面，<strong>選擇對應的機種後</strong>，用GITADORA ID搜尋擁有這首歌的玩家並加為好友",
+      "step3": "接著到遊樂場就可以玩了！但要注意，沒有互相加好友的話<strong>只會從分享的5首歌中隨機出現3首</strong>，可能要多試幾次才會出現～（如果有特別想玩的歌，建議多加幾位擁有該曲的好友以提高出現機率）"
+    },
+    "howToShare": {
+      "title": "分享歌曲的方法",
+      "desc1": "在官方網站的<a>『フレンドにオススメ』編集</a>頁面登錄歌曲，然後像平常一樣上傳skill資料，本頁面就會自動更新！",
+      "desc2": "（上傳skill資料的方法，請參考<internallink>本站首頁</internallink>的使用方法）",
+      "ps1": "根據官方規定，沒有互相加好友的話<strong>每次遊玩只會從5首歌中隨機分享3首</strong>。",
+      "ps2": "請注意，<strong>吉他和鼓的分享歌曲是分開設定的</strong>，在其中一邊分享的歌曲不一定會在另一邊分享。"
+    }
+  }
+}

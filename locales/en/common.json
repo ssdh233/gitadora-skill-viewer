@@ -54,7 +54,7 @@
     },
     "voice": {
       "title": "Feedback",
-      "desc1": "If you find a bug or have some suggestions, please feel free to leave a message on User Voice page :)"
+      "desc1": "If you find a bug or have some suggestions, feel free to reach out to @gsvfunsite on X :)"
     },
     "browser": {
       "title": "Recommended browser"
@@ -69,15 +69,13 @@
     "yes": "yes",
     "no": "no"
   },
-  "uservoice": {
-    "message": "If you find a bug or have some suggestions, please feel free to leave a message here :)"
-  },
   "list": {
     "title": "Player list",
     "searchPlaceholder": "Search by player name"
   },
   "kasegi": {
     "title": "song ranking",
+    "desc": "Song ranking for GITADORA {type} {scope} players.",
     "songname": "Name",
     "level": "Level",
     "percent": "%",
