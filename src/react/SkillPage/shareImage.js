@@ -17,32 +17,22 @@ const MAX_ROWS = 25;
 const DIFFS = ["BAS", "ADV", "EXT", "MAS"];
 const DEFAULT_LABELS = { song: "SONG", level: "LEVEL", achieve: "ACHIEVE", skill: "SKILL" };
 
-const FONT_FAMILY = [
-  '"Hiragino Sans"',
-  '"Hiragino Kaku Gothic ProN"',
-  '"Yu Gothic UI"',
-  "Meiryo",
-  '"Noto Sans JP"',
-  '"Noto Sans CJK JP"',
-  '"Malgun Gothic"',
-  '"Microsoft YaHei"',
-  "sans-serif"
-].join(",");
 // The page's version heading uses Andada
 const TITLE_FONT_FAMILY = 'Andada, Georgia, "Times New Roman", serif';
 
-const font = (size, weight = 400) => `${weight} ${size}px ${FONT_FAMILY}`;
-// The site's own font (MainContainer in App.jsx), for the profile table so it
-// looks exactly like the one on the page
-const pageFont = size => `400 ${size}px verdana`;
-// Difficulty labels (MAS, EXT-G...). Loaded from Google Fonts in
+// Exactly the page's font: only verdana (MainContainer in App.jsx), so the
+// characters verdana lacks (Japanese...) fall back to the same font as on the
+// page. Listing a Japanese font here would pick a different one (Yu Gothic UI
+// on Windows, whose kana are narrower than the page's).
+const font = (size, weight = 400) => `${weight} ${size}px verdana`;
+// Difficulty labels (MAS, EXT-G...), like the page. Loaded from Google Fonts in
 // htmlTemplate.js; see loadFonts().
 const LABEL_FONT = "Source Code Pro";
-const labelFont = size => `700 ${size}px "${LABEL_FONT}", ${FONT_FAMILY}`;
+const labelFont = size => `700 ${size}px "${LABEL_FONT}", verdana`;
 
 /**
- * Resolves once the web fonts used in the image are ready, or after a short
- * wait, so a slow or blocked font never stops the image (the fallback is used).
+ * Resolves once the web font the image uses is ready, or after a short wait,
+ * so a slow or blocked font never stops the image (the fallback is used).
  */
 export function loadFonts() {
   if (typeof document === "undefined" || !document.fonts || !document.fonts.load) return Promise.resolve();
@@ -188,10 +178,11 @@ function drawHeader(ctx, { versionName, type, playerName, skillPoint, hotPoint, 
 
   ctx.textAlign = "left";
   ctx.fillStyle = palette.heading;
-  ctx.font = `700 20px ${TITLE_FONT_FAMILY}`;
+  // The page's h3 (1.17em of 14px)
+  ctx.font = `700 16.4px ${TITLE_FONT_FAMILY}`;
   ctx.fillText(versionName, PADDING, y + 11);
   ctx.textAlign = "right";
-  ctx.font = font(17, 700);
+  ctx.font = font(16);
   ctx.fillText(type === "g" ? "GuitarFreaks" : "Drummania", WIDTH - PADDING, y + 11);
   y += 32;
 
@@ -207,9 +198,9 @@ function drawHeader(ctx, { versionName, type, playerName, skillPoint, hotPoint, 
   const thHeight = 22;
   const tdHeight = 26;
   const padX = 10;
-  ctx.font = pageFont(15);
+  ctx.font = font(14);
   const valueWidths = cells.map(([, value]) => ctx.measureText(value).width);
-  ctx.font = pageFont(13);
+  ctx.font = font(14);
   const widths = cells.map(([label], i) => Math.max(ctx.measureText(label).width, valueWidths[i]) + padX * 2);
   const tableWidth = widths.reduce((sum, w) => sum + w, 0) + spacing * (cells.length + 1);
   const top = y + 2;
@@ -222,12 +213,12 @@ function drawHeader(ctx, { versionName, type, playerName, skillPoint, hotPoint, 
     ctx.fillStyle = "#333333";
     ctx.fillRect(x, top + spacing, widths[i], thHeight);
     ctx.textAlign = "left";
-    ctx.font = pageFont(13);
+    ctx.font = font(14);
     ctx.fillStyle = COLORS.white;
     ctx.fillText(label, x + padX, top + spacing + thHeight / 2 + 1);
 
     const valueTop = top + spacing * 2 + thHeight;
-    ctx.font = pageFont(15);
+    ctx.font = font(14);
     ctx.fillStyle = levelFill(ctx, skillPoint, x + padX, valueTop + 4, Math.max(valueWidths[i], 40), tdHeight - 8);
     ctx.fillText(value, x + padX, valueTop + tdHeight / 2 + 1);
     x += widths[i] + spacing;
@@ -235,7 +226,7 @@ function drawHeader(ctx, { versionName, type, playerName, skillPoint, hotPoint, 
 }
 
 function drawTable(ctx, { caption, point, data, type, labels, palette }, left, top, width, rows) {
-  const cols = { no: 28, level: type === "g" ? 84 : 68, rate: 62, skill: 58 };
+  const cols = { no: 28, level: type === "g" ? 94 : 76, rate: 70, skill: 62 };
   // Every label the level cell may show; the widest sets its space (see drawPair)
   const diffLabels = DIFFS.flatMap(diff => (type === "g" ? [`${diff}-G`, `${diff}-B`] : [diff]));
   const nameWidth = width - cols.no - cols.level - cols.rate - cols.skill;
@@ -243,7 +234,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
   ctx.textBaseline = "middle";
 
   // Caption: "DRUM HOT" on the left, its point on the right
-  ctx.font = font(16, 700);
+  ctx.font = font(14, 700);
   ctx.fillStyle = palette.heading;
   ctx.textAlign = "left";
   ctx.fillText(caption, left + 2, y + 13);
@@ -257,7 +248,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
   roundRect(ctx, left, y, width, TH_HEIGHT, 4);
   ctx.fillStyle = COLORS.tableHeaderBg;
   ctx.fill();
-  ctx.font = font(12, 700);
+  ctx.font = font(13, 700);
   ctx.fillStyle = COLORS.white;
   const headerY = y + TH_HEIGHT / 2 + 1;
   let x = left + cols.no;
@@ -286,7 +277,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
 
       let cellX = left;
 
-      ctx.font = font(11, 400);
+      ctx.font = font(10.2);
       ctx.fillStyle = COLORS.subText;
       ctx.textAlign = "center";
       ctx.fillText(String(item.index), cellX + cols.no / 2, mid);
@@ -294,7 +285,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
 
       ctx.fillStyle = COLORS.text;
       ctx.textAlign = "left";
-      ctx.fillText(fitShrink(ctx, item.name, nameWidth - 12, 14, 11, 500), cellX + 6, mid);
+      ctx.fillText(fitShrink(ctx, item.name, nameWidth - 12, 13, 10, 400), cellX + 6, mid);
       cellX += nameWidth;
 
       drawPair(
@@ -303,7 +294,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
         cols.level,
         mid,
         Number(item.diff_value).toFixed(2),
-        font(13, 400),
+        font(13),
         COLORS.text,
         type === "g" ? `${item.diff}-${item.part}` : item.diff,
         labelFont(13),
@@ -312,13 +303,13 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
       );
       cellX += cols.level;
 
-      ctx.font = font(13, 400);
+      ctx.font = font(13);
       ctx.fillStyle = COLORS.text;
       ctx.textAlign = "center";
       ctx.fillText(item.achive_value, cellX + cols.rate / 2, mid);
       cellX += cols.rate;
 
-      ctx.font = font(15, 400);
+      ctx.font = font(13);
       ctx.fillStyle = COLORS.text;
       ctx.textAlign = "right";
       ctx.fillText(Number(item.skill_value).toFixed(2), cellX + cols.skill - 8, mid);
@@ -393,7 +384,7 @@ export function renderSkillImage({
 
   ctx.textBaseline = "middle";
   ctx.textAlign = "left";
-  ctx.font = font(13, 500);
+  ctx.font = font(13);
   ctx.fillStyle = palette.footer;
   ctx.fillText(`Updated at ${updateDate}`, PADDING, y + footerHeight / 2);
   ctx.textAlign = "right";
