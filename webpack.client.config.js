@@ -12,7 +12,12 @@ const clientConfig = {
   mode: isDevelopment ? "development" : "production",
   devServer: {
     contentBase: "./src/public",
-    port: 8000
+    // the SSR page loads http://localhost:8000/js/bundle.js (src/server.js)
+    publicPath: "/js/",
+    port: 8000,
+    // the page is served by the app on another port
+    headers: { "Access-Control-Allow-Origin": "*" },
+    disableHostCheck: true
   },
   entry: {
     bundle: ["@babel/polyfill", `${SRC_DIR}/client.js`]
