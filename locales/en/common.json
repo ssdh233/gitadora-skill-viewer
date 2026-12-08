@@ -17,24 +17,30 @@
     "upload": {
       "title": "Upload skill data",
       "step1": {
-        "desc": "1.Add the below script to bookmark",
-        "remark": "※Some browsers（e.g. safari、chrome on mobile）don't provide the feature of creating a new bookmark. In that case you can add a bookmark for any site first, then edit it and replace the URL address with the below script.",
-        "imgDesc1": "The bookmark name doesn't matter. Put whatever you like.",
+        "desc": "1.Add the script below to your bookmarks",
+        "remark": "※Some browsers (e.g. Safari, Chrome on mobile) don't let you create a new bookmark directly. In that case, bookmark any site first, then edit that bookmark and replace its URL with the script above.",
+        "imgDesc1": "A short name is recommended",
         "imgDesc2": "Paste the script on the URL input",
         "currentVersion": "For current version: ",
         "currentVersionDesc": "(This script is always getting data from the latest version. No need to update the script when next version comes)",
-        "oldVersion": "For old version:"
+        "oldVersion": "Scripts for older versions",
+        "secondVersionDesc": "(Only if you want to upload GALAXY WAVE data)",
+        "dragHint": "On PC, you can also just drag the <b>GSV</b> button next to the script to your bookmarks bar."
       },
       "step2": {
-        "desc": "2.<b>Log in to GITADORA official site</b>, and click the added bookmark",
-        "imgDesc1": "Make sure you are on Konami official site",
+        "desc": "2.<b>Log in to the GITADORA official site (<a>p.eagate.573.jp</a>)</b>, then click the bookmark you added",
+        "imgDesc1": "Make sure you are on the GITADORA official site",
         "imgDesc2": "After login, click the bookmark which you just added",
-        "androidWorkaround": "If nothing happens after clicking the bookmark, your device might not support executing javascripts from bookmark (it usually happens on Android devices). If so, you could try<steps>123</steps>",
+        "androidWorkaround": "If nothing happens after clicking the bookmark, your device might not support running scripts from bookmarks (common on Android). In that case, try the following:<steps>123</steps> (<a>Explanation with images</a>)",
         "androidWorkaroundStep1": "Copy the script above",
         "androidWorkaroundStep2": "Go to GITADORA official site, then paste the script into address bar",
         "androidWorkaroundStep3": "After pasting, add <code>javascript:</code> to the beginning of address bar <question>?</question>",
         "androidWorkaroundStep4": "Press enter to execute the script",
-        "androidWorkaroundDesc": "Most of the browsers would remove <code>javascript:</code> while pasting to address bar, so you will need to add it back again. Skip this step if <code>javascript:</code> still exsits."
+        "androidWorkaroundDesc": "Most browsers remove <code>javascript:</code> when you paste into the address bar, so you need to add it back. Skip this step if <code>javascript:</code> is still there.",
+        "addressBarStep1": "Open the GITADORA official site",
+        "addressBarStep2": "Type the name of the bookmark you added into the address bar",
+        "addressBarStep3": "Tap the bookmark shown in the suggestions",
+        "androidWorkaroundFallback": "If that still doesn't work, you can paste the script directly into the address bar:<steps>123</steps>"
       },
       "step3": {
         "desc": "3.Wait for 5 to 10 seconds. It will jump to your skill page after finishing uploading. <b>Use this URL to share your skill data with others.</b>",

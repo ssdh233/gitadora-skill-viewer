@@ -18,23 +18,29 @@
       "title": "스킬 데이터 업로드 하기",
       "step1": {
         "desc": "1. 아래의 스크립트를 북마크에 추가하세요.",
-        "remark": "※일부 브라우저(예: 사파리, 크롬 모바일)는 북마크를 직접 새로 만드는 기능을 제공하지 않습니다. 그런 경우에는 아무 사이트나 북마크에 등록한 뒤, 해당 북마크의 URL을 아래 스크립트로 바꾸시면 됩니다.",
-        "imgDesc1": "북마크의 이름은 원하시는 이름으로 넣으세요",
+        "remark": "※일부 브라우저(예: 사파리, 크롬 모바일)는 북마크를 직접 새로 만드는 기능을 제공하지 않습니다. 그런 경우에는 아무 사이트나 북마크에 등록한 뒤, 해당 북마크의 URL을 위의 스크립트로 바꾸시면 됩니다.",
+        "imgDesc1": "이름은 짧게 하는 것을 추천합니다",
         "imgDesc2": "URL란에 스크립트를 붙여넣으세요",
         "currentVersion": "현행 버전용 스크립트:",
         "currentVersionDesc": "(이 스크립트는 항상 현행 버전으로부터 스킬 데이터를 가져옵니다. 버전이 바뀌었을 때 별도로 북마크를 수정하지 않아도 됩니다.)",
-        "oldVersion": "구 버전용 스크립트:"
+        "oldVersion": "이전 버전용 스크립트",
+        "secondVersionDesc": "(GALAXY WAVE 데이터를 업로드하려는 경우에만)",
+        "dragHint": "PC에서는 스크립트 오른쪽의 <b>GSV</b> 버튼을 북마크바로 드래그하기만 해도 등록할 수 있습니다."
       },
       "step2": {
-        "desc": "2. <strong>기타도라 공식 사이트에 로그인 하신 뒤</strong>, 1번에서 추가한 북마크를 클릭해 주세요.",
-        "imgDesc1": "코나미 공식 사이트인지 꼭 확인하세요",
+        "desc": "2. <strong>기타도라 공식 사이트(<a>p.eagate.573.jp</a>)에 로그인 하신 뒤</strong>, 1번에서 추가한 북마크를 클릭해 주세요.",
+        "imgDesc1": "기타도라 공식 사이트인지 꼭 확인하세요",
         "imgDesc2": "로그인 하신 뒤, 추가한 북마크를 클릭하세요",
-        "androidWorkaround": "북마크를 클릭해도 아무 반응이 없다면, 사용 중인 기기가 북마크에서 자바스크립트를 실행하는 기능을 지원하지 않을 수 있습니다(주로 안드로이드 기기에서 발생합니다). 그런 경우에는 다음 방법을 시도해 보세요.<steps>123</steps>",
+        "androidWorkaround": "북마크를 클릭해도 아무 반응이 없다면, 사용 중인 기기가 북마크에서 자바스크립트를 실행하는 기능을 지원하지 않을 수 있습니다(주로 안드로이드 기기에서 발생합니다). 그런 경우에는 다음 방법을 시도해 보세요.<steps>123</steps> (<a>이미지로 보는 설명</a>)",
         "androidWorkaroundStep1": "위의 스크립트를 복사하세요",
         "androidWorkaroundStep2": "기타도라 공식 사이트로 이동한 뒤, 주소창에 스크립트를 붙여넣으세요",
         "androidWorkaroundStep3": "붙여넣은 뒤, 주소창 맨 앞에 <code>javascript:</code>를 추가하세요 <question>?</question>",
         "androidWorkaroundStep4": "엔터 키를 눌러 스크립트를 실행하세요",
-        "androidWorkaroundDesc": "대부분의 브라우저는 주소창에 붙여넣을 때 <code>javascript:</code>를 자동으로 지우기 때문에, 직접 다시 입력해야 합니다. 붙여넣은 뒤에도 <code>javascript:</code>가 남아 있다면 이 단계는 건너뛰세요."
+        "androidWorkaroundDesc": "대부분의 브라우저는 주소창에 붙여넣을 때 <code>javascript:</code>를 자동으로 지우기 때문에, 직접 다시 입력해야 합니다. 붙여넣은 뒤에도 <code>javascript:</code>가 남아 있다면 이 단계는 건너뛰세요.",
+        "addressBarStep1": "기타도라 공식 사이트를 여세요",
+        "addressBarStep2": "주소창에 추가한 북마크의 이름을 입력하세요",
+        "addressBarStep3": "추천 목록에 표시된 북마크를 탭하세요",
+        "androidWorkaroundFallback": "그래도 동작하지 않는다면, 스크립트를 주소창에 직접 붙여넣어 실행할 수도 있습니다.<steps>123</steps>"
       },
       "step3": {
         "desc": "3. 5~10초 정도 기다리시면, 업로드가 끝난 후 자동으로 스킬 페이지로 이동합니다. <strong>이 URL을 통해 다른 사람과 스킬 표를 공유하세요.</strong>",

@@ -18,23 +18,29 @@
       "title": "上傳skill資料",
       "step1": {
         "desc": "1.將下面的程式碼加入瀏覽器的書籤",
-        "remark": "※部分瀏覽器（例如Safari、手機版Chrome）無法直接新增書籤。這時可以先將任意網站加入書籤，再編輯該書籤，把網址欄的內容換成下面的程式碼即可。",
-        "imgDesc1": "書籤名稱可以隨意填寫",
+        "remark": "※部分瀏覽器（例如Safari、手機版Chrome）無法直接新增書籤。這時可以先將任意網站加入書籤，再編輯該書籤，把網址欄的內容換成上面的程式碼即可。",
+        "imgDesc1": "名稱建議簡短一些",
         "imgDesc2": "把程式碼貼到網址欄",
         "currentVersion": "目前版本",
         "currentVersionDesc": "(這段程式碼會一直對應最新版本，改版時也不需要更新書籤)",
-        "oldVersion": "舊版本"
+        "oldVersion": "更早版本的程式碼",
+        "secondVersionDesc": "（僅在需要上傳GALAXY WAVE的資料時使用）",
+        "dragHint": "電腦上也可以直接把程式碼右邊的<b>GSV</b>按鈕拖曳到書籤列來加入書籤。"
       },
       "step2": {
-        "desc": "2.<b>在KONAMI官方網站保持登入狀態時</b>，點擊剛才加入的書籤",
-        "imgDesc1": "確認目前在KONAMI的官方網站上",
+        "desc": "2.<b>在GITADORA官方網站（<a>p.eagate.573.jp</a>）保持登入狀態時</b>，點擊剛才加入的書籤",
+        "imgDesc1": "確認目前在GITADORA的官方網站上",
         "imgDesc2": "登入後點擊這個書籤",
-        "androidWorkaround": "如果點擊書籤後沒有反應，可能是裝置不支援從書籤執行程式碼（Android裝置較常發生）。這時可以嘗試以下方法<steps>123</steps>",
+        "androidWorkaround": "如果點擊書籤後沒有反應，可能是裝置不支援從書籤執行程式碼（Android裝置較常發生）。這時可以嘗試以下方法<steps>123</steps>（<a>圖片說明</a>）",
         "androidWorkaroundStep1": "複製上面的程式碼",
         "androidWorkaroundStep2": "前往GITADORA官方網站，把程式碼貼到網址列",
         "androidWorkaroundStep3": "貼上後，在網址列的最前面加上<code>javascript:</code> <question>?</question>",
         "androidWorkaroundStep4": "按下Enter鍵執行程式碼",
-        "androidWorkaroundDesc": "大部分瀏覽器在貼到網址列時會自動刪除開頭的<code>javascript:</code>，所以需要手動重新輸入。如果貼上後<code>javascript:</code>仍然存在，請略過這個步驟。"
+        "androidWorkaroundDesc": "大部分瀏覽器在貼到網址列時會自動刪除開頭的<code>javascript:</code>，所以需要手動重新輸入。如果貼上後<code>javascript:</code>仍然存在，請略過這個步驟。",
+        "addressBarStep1": "開啟GITADORA官方網站",
+        "addressBarStep2": "在網址列輸入剛才加入的書籤名稱",
+        "addressBarStep3": "點擊建議清單中出現的書籤",
+        "androidWorkaroundFallback": "如果還是不行，也可以把程式碼直接貼到網址列執行<steps>123</steps>"
       },
       "step3": {
         "desc": "3.等待約5～10秒後，就會自動跳轉到skill表的頁面。<b>請記下跳轉後的網址（可以用來分享你的skill表）</b>",

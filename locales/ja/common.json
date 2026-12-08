@@ -18,23 +18,29 @@
       "title": "スキルデータのアップロード",
       "step1": {
         "desc": "1.ブックマークに下記のスクリプトを登録",
-        "remark": "一部のブラウザ（Safari、スマホのChromeとか）ではブックマークの新規作成ができませんが、<ol><li>とりあえず任意のウェブサイトをブックマークに登録</li><li>登録したブックマークを編集</li><li>URLアドレスのところに、登録したURLを消してスクリプトを入れる</li></ol>の手順でもスクリプトをブックマークに登録することができます。",
-        "imgDesc1": "名前は適当でいい",
+        "remark": "一部のブラウザ（Safari、スマホのChromeなど）ではブックマークを新規作成できません。その場合は<ol><li>任意のウェブサイトをブックマークに登録する</li><li>登録したブックマークを編集する</li><li>URL欄の内容を消して、上のスクリプトを貼り付ける</li></ol>の手順で登録できます。",
+        "imgDesc1": "名前は短いものがおすすめ",
         "imgDesc2": "URLのところにスクリプトをペーストして",
         "currentVersion": "現行バージョン",
         "currentVersionDesc": "(このスクリプトは常に現行バージョンに対応しています。新しいバージョンになってもスクリプトを更新する必要がありません。)",
-        "oldVersion": "古いバージョン"
+        "oldVersion": "さらに古いバージョンのスクリプト",
+        "secondVersionDesc": "（GALAXY WAVEのデータをアップロードしたい場合のみ）",
+        "dragHint": "PCの場合は、スクリプト右側の<b>GSV</b>ボタンをブックマークバーにドラッグするだけでも登録できます。"
       },
       "step2": {
-        "desc": "2.<b>コナミ様のサイトにログインした状態で</b>、登録されたブックマークをクリック",
-        "imgDesc1": "コナミ様のサイトにいることを確認",
+        "desc": "2.<b>ギタドラ公式サイト（<a>p.eagate.573.jp</a>）にログインした状態で</b>、登録したブックマークをクリック",
+        "imgDesc1": "ギタドラ公式サイトにいることを確認",
         "imgDesc2": "ログインした状態でブックマークをクリック",
-        "androidWorkaround": "ブックマークをクリックして反応がなかった場合、お持ちのデバイスはブックマークでのスクリプト実行をサポートしていない可能性があります（特にAndroid機種が多い）。その場合は<steps>123</steps>という方法もあります。（<a>画像による説明 thanks@beit_soldier</a>）",
+        "androidWorkaround": "ブックマークをクリックしても反応がない場合、お持ちのデバイスはブックマークからのスクリプト実行をサポートしていない可能性があります（特にAndroid機種が多い）。その場合は次の方法を試してください。<steps>123</steps>（<a>画像による説明</a>）",
         "androidWorkaroundStep1": "上のスクリプトをコピーする",
-        "androidWorkaroundStep2": "ギタドラの公式サイトにアクセスし、上のスクリプトをペーストする",
+        "androidWorkaroundStep2": "ギタドラ公式サイトを開き、アドレスバーにスクリプトを貼り付ける",
         "androidWorkaroundStep3": "<code>javascript:</code>を先頭に追加する<question>?</question>",
         "androidWorkaroundStep4": "エンターキーを押してスクリプトを実行する",
-        "androidWorkaroundDesc": "ほとんどのブラウザはペーストする時に先頭の<code>javascript:</code>を消しますため、ペースト後手動で追加し直す必要があります。もしペースト後すでに先頭に<code>javascript:</code>があった場合、このステップは要りません。"
+        "androidWorkaroundDesc": "ほとんどのブラウザは貼り付ける時に先頭の<code>javascript:</code>を消してしまうため、貼り付けた後に手動で追加し直す必要があります。貼り付けた後も先頭に<code>javascript:</code>が残っている場合、このステップは不要です。",
+        "addressBarStep1": "ギタドラ公式サイトを開く",
+        "addressBarStep2": "アドレスバーに、登録したブックマークの名前を入力する",
+        "addressBarStep3": "候補に表示されたブックマークをタップする",
+        "androidWorkaroundFallback": "それでも動かない場合は、スクリプトを直接アドレスバーに貼り付けて実行することもできます。<steps>123</steps>（<a>画像による説明 thanks@beit_soldier</a>）"
       },
       "step3": {
         "desc": "3.データのアップロードが終わったらすぐ（約5~10秒）スキル表示ページへの遷移が行われます。<b>遷移先のURLを控えてください</b>",

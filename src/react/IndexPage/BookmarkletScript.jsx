@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import styled from "styled-components";
 import Select from "@material-ui/core/Select";
 import MenuItem from "@material-ui/core/MenuItem";
@@ -27,6 +27,10 @@ function BookmarkletScript() {
 
   return (
     <>
+      <DragHint>
+        <FormattedMessage id="how.upload.step1.dragHint" values={{ b: content => <b>{content}</b> }} />
+      </DragHint>
+
       <div>
         <FormattedMessage id="how.upload.step1.currentVersion" />
         {" " + VERSION_NAME[CURRENT_VERSION] + " "}
@@ -35,61 +39,44 @@ function BookmarkletScript() {
         </Desc>
       </div>
 
-      <ScriptDiv>
-        <span>{latestScript}</span>
-        <MuiIconButton
-          onClick={() => {
-            navigator.clipboard.writeText(latestScript);
-            setSnackbarOpen(true);
-          }}
-        >
-          <FileCopyIcon fontSize="small" />
-        </MuiIconButton>
-      </ScriptDiv>
-
-      <div>{" " + VERSION_NAME[CURRENT_VERSION_2] + " "}</div>
-
-      <ScriptDiv>
-        <span>{latestScript2}</span>
-        <MuiIconButton
-          onClick={() => {
-            navigator.clipboard.writeText(latestScript2);
-            setSnackbarOpen(true);
-          }}
-        >
-          <FileCopyIcon fontSize="small" />
-        </MuiIconButton>
-      </ScriptDiv>
+      <ScriptBox script={latestScript} name="GSV" onCopy={() => setSnackbarOpen(true)} />
 
       <div>
-        <FormattedMessage id="how.upload.step1.oldVersion" />
-        <MuiSelect
-          inputProps={{ name: "version" }}
-          style={{ marginLeft: 10 }}
-          value={select}
-          onChange={event => {
-            setSelect(event.target.value);
-          }}
-        >
-          {ON_SERVICE_VERSIONS.slice(2).map(version => (
-            <MenuItem key={version} value={version}>
-              {VERSION_NAME[version]}
-            </MenuItem>
-          ))}
-        </MuiSelect>
+        {VERSION_NAME[CURRENT_VERSION_2] + " "}
+        <Desc>
+          <FormattedMessage id="how.upload.step1.secondVersionDesc" />
+        </Desc>
       </div>
 
-      <ScriptDiv>
-        <span>{versionScript}</span>
-        <MuiIconButton
-          onClick={() => {
-            navigator.clipboard.writeText(versionScript);
-            setSnackbarOpen(true);
-          }}
-        >
-          <FileCopyIcon fontSize="small" />
-        </MuiIconButton>
-      </ScriptDiv>
+      <ScriptBox
+        script={latestScript2}
+        name={"GSV " + VERSION_NAME[CURRENT_VERSION_2]}
+        onCopy={() => setSnackbarOpen(true)}
+      />
+
+      <OldVersions>
+        <summary>
+          <FormattedMessage id="how.upload.step1.oldVersion" />
+        </summary>
+        <div>
+          <MuiSelect
+            inputProps={{ name: "version" }}
+            style={{ marginLeft: 10 }}
+            value={select}
+            onChange={event => {
+              setSelect(event.target.value);
+            }}
+          >
+            {ON_SERVICE_VERSIONS.slice(2).map(version => (
+              <MenuItem key={version} value={version}>
+                {VERSION_NAME[version]}
+              </MenuItem>
+            ))}
+          </MuiSelect>
+        </div>
+
+        <ScriptBox script={versionScript} name={"GSV " + VERSION_NAME[select]} onCopy={() => setSnackbarOpen(true)} />
+      </OldVersions>
 
       <MuiSnackbar
         anchorOrigin={{
@@ -104,6 +91,33 @@ function BookmarkletScript() {
         }
       />
     </>
+  );
+}
+
+function ScriptBox({ script, name, onCopy }) {
+  const linkRef = useRef(null);
+
+  // React warns on javascript: URLs in JSX, so the href is set after mount.
+  // Dragging this link to the bookmarks bar registers the script, named after the link text.
+  useEffect(() => {
+    if (linkRef.current) linkRef.current.setAttribute("href", script);
+  }, [script]);
+
+  return (
+    <ScriptDiv>
+      <span>{script}</span>
+      <DragLink ref={linkRef} onClick={event => event.preventDefault()} title={name}>
+        {name}
+      </DragLink>
+      <MuiIconButton
+        onClick={() => {
+          navigator.clipboard.writeText(script);
+          onCopy();
+        }}
+      >
+        <FileCopyIcon fontSize="small" />
+      </MuiIconButton>
+    </ScriptDiv>
   );
 }
 
@@ -163,6 +177,39 @@ const Desc = styled.span`
 
   @media (max-width: 742px) {
     font-size: 12px;
+  }
+`;
+
+const DragLink = styled.a`
+  align-self: center;
+  flex-shrink: 0;
+  margin-left: 12px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px dashed ${({ theme }) => theme.link};
+  color: ${({ theme }) => theme.link};
+  font-size: 12px;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: grab;
+
+  @media (max-width: 742px) {
+    display: none;
+  }
+`;
+
+const DragHint = styled.p`
+  font-size: 14px;
+
+  @media (max-width: 742px) {
+    display: none;
+  }
+`;
+
+const OldVersions = styled.details`
+  > summary {
+    cursor: pointer;
+    color: ${({ theme }) => theme.link};
   }
 `;
 
