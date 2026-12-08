@@ -17,6 +17,7 @@ import useLocalStorage from "../useLocalStorage";
 import { VERSION_NAME, CURRENT_VERSION } from "../../constants.js";
 import skillColorStyles from "../styles/skillColor.js";
 import SkillTable from "./SkillTable.jsx";
+import ShareButtons from "./ShareButtons.jsx";
 
 function getSkillPoint(skillData) {
   if (!skillData) return 0;
@@ -100,24 +101,44 @@ function SkillPage(props) {
           )}
         </SwitchLink>
       )}
-      <ProfileTable>
-        <thead>
-          <tr>
-            <ProfileTableTh>NAME</ProfileTableTh>
-            <ProfileTableTh>SKILL</ProfileTableTh>
-            <ProfileTableTh>HOT</ProfileTableTh>
-            <ProfileTableTh>OTHER</ProfileTableTh>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{playerName}</ProfileTableTd>
-            <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{skillPoint}</ProfileTableTd>
-            <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{skill.hot.point.toFixed(2)}</ProfileTableTd>
-            <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{skill.other.point.toFixed(2)}</ProfileTableTd>
-          </tr>
-        </tbody>
-      </ProfileTable>
+      <ProfileRow>
+        <ProfileTable>
+          <thead>
+            <tr>
+              <ProfileTableTh>NAME</ProfileTableTh>
+              <ProfileTableTh>SKILL</ProfileTableTh>
+              <ProfileTableTh>HOT</ProfileTableTh>
+              <ProfileTableTh>OTHER</ProfileTableTh>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{playerName}</ProfileTableTd>
+              <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{skillPoint}</ProfileTableTd>
+              <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{skill.hot.point.toFixed(2)}</ProfileTableTd>
+              <ProfileTableTd className={`lv${Math.floor(level / 2)}`}>{skill.other.point.toFixed(2)}</ProfileTableTd>
+            </tr>
+          </tbody>
+        </ProfileTable>
+        <ShareButtons
+          shareText={`${title} ${skillPoint}`}
+          fileName={`gsv_${version}_${playerId}_${type}.png`}
+          imageParams={{
+            versionName: fullVersionName,
+            type,
+            playerName,
+            skill,
+            updateDate,
+            // same headers as the table on the page
+            labels: {
+              song: formatMessage({ id: "skill.songName" }),
+              level: formatMessage({ id: "skill.level" }),
+              achieve: formatMessage({ id: "skill.achieve" }),
+              skill: formatMessage({ id: "skill.skillPoint" })
+            }
+          }}
+        />
+      </ProfileRow>
       {props.rivalSkillData && (
         <p>
           <FormattedMessage
@@ -326,6 +347,14 @@ const SwitchLink = styled.div`
   @media (max-width: 742px) {
     font-size: 14px;
   }
+`;
+
+// The profile table with the share button on its right
+const ProfileRow = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  column-gap: 12px;
 `;
 
 const ProfileTable = styled.table`

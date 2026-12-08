@@ -123,7 +123,15 @@
     "songName": "曲名",
     "level": "level",
     "achieve": "达成率",
-    "skillPoint": "skill"
+    "skillPoint": "skill",
+    "shareOnX": "分享到X",
+    "shareDialogCopying": "正在复制图片...",
+    "shareDialogCopied": "图片已复制。打开X的发帖页面，在输入框中按 Ctrl+V（Mac 为 ⌘+V）即可粘贴图片。",
+    "shareDialogNoCopy": "此浏览器无法复制图片。请先保存图片，再在X的发帖页面中添加。",
+    "shareDialogCancel": "取消",
+    "shareDialogSave": "保存图片",
+    "shareDialogOpenX": "打开X",
+    "shareImageError": "无法生成图片"
   },
   "sharedSongs": {
     "title": "解禁曲共享",
