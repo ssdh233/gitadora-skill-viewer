@@ -12,6 +12,7 @@ import ListPage from "./ListPage";
 import SkillPageContainer, { SavedSkillPageContainer } from "./SkillPage";
 import SharedSongsPage from "./SharedSongsPage";
 import ErrorListPage from "./ErrorListPage";
+import VersionPage from "./VersionPage";
 import theme from "../theme.js";
 import { Helmet } from "react-helmet";
 import { ThemeProvider as MuiThemeProvider } from "@material-ui/styles";
@@ -70,6 +71,7 @@ function App({ initialThemeKey = "default" }) {
               <Route exact path="/:locale" component={IndexPage} />
               <Route exact path="/:locale/uservoice" component={UserVoicePage} />
               <Route exact path="/:locale/errorlist" component={ErrorListPage} />
+              <Route exact path="/:locale/version" component={VersionPage} />
               <Route exact path="/:locale/:version/kasegi/:type/:scope" component={KasegiNewPage} />
               <Route exact path="/:locale/:version/kasegi_old" component={KasegiIndexPage} />
               <Route exact path="/:locale/:version/kasegi_old/:type/:scope" component={KasegiPage} />
