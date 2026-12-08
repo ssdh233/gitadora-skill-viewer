@@ -2,8 +2,8 @@
 # The deploy workflow writes this file there, builds .env from SSM Parameter
 # Store (/gsv/env) and appends IMAGE_TAG=<git sha> to it.
 #
-# No host port: the shared Caddy proxy reaches the app over the external
-# "web" network as gsv:3000.
+# Public traffic goes through the shared Caddy proxy, which reaches the app
+# over the external "web" network as gsv:3000.
 services:
   app:
     image: ghcr.io/ssdh233/gitadora-skill-viewer:${IMAGE_TAG:-latest}
@@ -11,6 +11,12 @@ services:
     env_file: .env
     environment:
       PORT: "3000"
+      # Shown on /<locale>/version
+      RUNTIME: ec2
+    # Loopback only (not reachable from outside): lets you check the app with
+    # SSM port forwarding (AWS-StartPortForwardingSession, portNumber=3000)
+    ports:
+      - "127.0.0.1:3000:3000"
     networks:
       web:
         aliases:

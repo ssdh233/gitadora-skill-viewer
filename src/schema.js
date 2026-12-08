@@ -11,6 +11,7 @@ const typeDefs = gql`
     sharedSongSuggestions(type: GameType): [String]
     sharedSongs(input: String, type: GameType): [User]
     errors: [Error]
+    serverInfo: ServerInfo
   }
 
   type Mutation {
@@ -102,6 +103,12 @@ const typeDefs = gql`
   type SharedSongs {
     g: [String]
     d: [String]
+  }
+
+  type ServerInfo {
+    appVersion: String
+    runtime: String
+    commit: String
   }
 
   type Error {
