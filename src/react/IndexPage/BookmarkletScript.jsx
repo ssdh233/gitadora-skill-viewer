@@ -47,9 +47,7 @@ function BookmarkletScript() {
         </MuiIconButton>
       </ScriptDiv>
 
-      <div>
-        {" " + VERSION_NAME[CURRENT_VERSION_2] + " "}
-      </div>
+      <div>{" " + VERSION_NAME[CURRENT_VERSION_2] + " "}</div>
 
       <ScriptDiv>
         <span>{latestScript2}</span>
