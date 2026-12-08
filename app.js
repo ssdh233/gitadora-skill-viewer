@@ -65,6 +65,7 @@ app.get("*", (req, res) => {
 
 // for jobs
 fs.readdirSync("./src/jobs").forEach(file => {
+  if (process.env.DISABLE_CRON === "true") return;
   if (file.substr(-3) == ".js") {
     let job = require(`./src/jobs/${file}`);
 
