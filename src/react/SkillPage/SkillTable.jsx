@@ -212,7 +212,6 @@ const SkillTableNameTd = styled(SkillTableTd)`
 
 const SkillTableSkillTd = styled(SkillTableTd)`
   text-align: right;
-  font-weight: bold;
   border-radius: 0 3px 3px 0;
 `;
 

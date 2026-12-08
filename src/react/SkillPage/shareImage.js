@@ -286,7 +286,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
 
       let cellX = left;
 
-      ctx.font = font(11, 500);
+      ctx.font = font(11, 400);
       ctx.fillStyle = COLORS.subText;
       ctx.textAlign = "center";
       ctx.fillText(String(item.index), cellX + cols.no / 2, mid);
@@ -303,7 +303,7 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
         cols.level,
         mid,
         Number(item.diff_value).toFixed(2),
-        font(13, 600),
+        font(13, 400),
         COLORS.text,
         type === "g" ? `${item.diff}-${item.part}` : item.diff,
         labelFont(13),
@@ -312,13 +312,13 @@ function drawTable(ctx, { caption, point, data, type, labels, palette }, left, t
       );
       cellX += cols.level;
 
-      ctx.font = font(13, 500);
+      ctx.font = font(13, 400);
       ctx.fillStyle = COLORS.text;
       ctx.textAlign = "center";
       ctx.fillText(item.achive_value, cellX + cols.rate / 2, mid);
       cellX += cols.rate;
 
-      ctx.font = font(15, 700);
+      ctx.font = font(15, 400);
       ctx.fillStyle = COLORS.text;
       ctx.textAlign = "right";
       ctx.fillText(Number(item.skill_value).toFixed(2), cellX + cols.skill - 8, mid);
