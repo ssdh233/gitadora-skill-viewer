@@ -35,61 +35,35 @@ function BookmarkletScript() {
         </Desc>
       </div>
 
-      <ScriptDiv>
-        <span>{latestScript}</span>
-        <MuiIconButton
-          onClick={() => {
-            navigator.clipboard.writeText(latestScript);
-            setSnackbarOpen(true);
-          }}
-        >
-          <FileCopyIcon fontSize="small" />
-        </MuiIconButton>
-      </ScriptDiv>
+      <ScriptBox script={latestScript} onCopy={() => setSnackbarOpen(true)} />
 
-      <div>{" " + VERSION_NAME[CURRENT_VERSION_2] + " "}</div>
+      <div>{VERSION_NAME[CURRENT_VERSION_2]}</div>
 
-      <ScriptDiv>
-        <span>{latestScript2}</span>
-        <MuiIconButton
-          onClick={() => {
-            navigator.clipboard.writeText(latestScript2);
-            setSnackbarOpen(true);
-          }}
-        >
-          <FileCopyIcon fontSize="small" />
-        </MuiIconButton>
-      </ScriptDiv>
+      <ScriptBox script={latestScript2} onCopy={() => setSnackbarOpen(true)} />
 
-      <div>
-        <FormattedMessage id="how.upload.step1.oldVersion" />
-        <MuiSelect
-          inputProps={{ name: "version" }}
-          style={{ marginLeft: 10 }}
-          value={select}
-          onChange={event => {
-            setSelect(event.target.value);
-          }}
-        >
-          {ON_SERVICE_VERSIONS.slice(2).map(version => (
-            <MenuItem key={version} value={version}>
-              {VERSION_NAME[version]}
-            </MenuItem>
-          ))}
-        </MuiSelect>
-      </div>
+      <OldVersions>
+        <summary>
+          <FormattedMessage id="how.upload.step1.oldVersion" />
+        </summary>
+        <div>
+          <MuiSelect
+            inputProps={{ name: "version" }}
+            style={{ marginLeft: 10 }}
+            value={select}
+            onChange={event => {
+              setSelect(event.target.value);
+            }}
+          >
+            {ON_SERVICE_VERSIONS.slice(2).map(version => (
+              <MenuItem key={version} value={version}>
+                {VERSION_NAME[version]}
+              </MenuItem>
+            ))}
+          </MuiSelect>
+        </div>
 
-      <ScriptDiv>
-        <span>{versionScript}</span>
-        <MuiIconButton
-          onClick={() => {
-            navigator.clipboard.writeText(versionScript);
-            setSnackbarOpen(true);
-          }}
-        >
-          <FileCopyIcon fontSize="small" />
-        </MuiIconButton>
-      </ScriptDiv>
+        <ScriptBox script={versionScript} onCopy={() => setSnackbarOpen(true)} />
+      </OldVersions>
 
       <MuiSnackbar
         anchorOrigin={{
@@ -104,6 +78,22 @@ function BookmarkletScript() {
         }
       />
     </>
+  );
+}
+
+function ScriptBox({ script, onCopy }) {
+  return (
+    <ScriptDiv>
+      <span>{script}</span>
+      <MuiIconButton
+        onClick={() => {
+          navigator.clipboard.writeText(script);
+          onCopy();
+        }}
+      >
+        <FileCopyIcon fontSize="small" />
+      </MuiIconButton>
+    </ScriptDiv>
   );
 }
 
@@ -163,6 +153,13 @@ const Desc = styled.span`
 
   @media (max-width: 742px) {
     font-size: 12px;
+  }
+`;
+
+const OldVersions = styled.details`
+  > summary {
+    cursor: pointer;
+    color: ${({ theme }) => theme.link};
   }
 `;
 
