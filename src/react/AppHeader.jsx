@@ -43,6 +43,8 @@ function AppHeader(props) {
     location: { search, pathname },
     theme
   } = props;
+  // path after the locale segment, e.g. "/zh-tw/version" -> "/version"
+  const pathWithoutLocale = pathname.substring(locale.length + 1);
   const toggleTheme = useContext(ThemeToggleContext);
 
   const isDark = theme.key === "dark";
@@ -51,13 +53,13 @@ function AppHeader(props) {
     <AppHeaderDiv>
       <Helmet htmlAttributes={{ lang: locale }}>
         <meta charSet="utf-8" />
-        <link rel="canonical" href={`http://gsv.fun/${locale}${pathname.substring(3)}`} />
-        {["ja", "en", "zh", "ko"].map(hrefLocale => (
+        <link rel="canonical" href={`http://gsv.fun/${locale}${pathWithoutLocale}`} />
+        {["ja", "en", "zh", "zh-tw", "ko"].map(hrefLocale => (
           <link
             key={hrefLocale}
             rel="alternate"
             hrefLang={hrefLocale}
-            href={`http://gsv.fun/${hrefLocale}${pathname.substring(3)}`}
+            href={`http://gsv.fun/${hrefLocale}${pathWithoutLocale}`}
           />
         ))}
       </Helmet>
@@ -213,17 +215,20 @@ function AppHeader(props) {
           }}
         >
           <MuiMenuList>
-            <a href={`/en${pathname.substring(3)}${search}`}>
+            <a href={`/en${pathWithoutLocale}${search}`}>
               <MuiMenuItem>English</MuiMenuItem>
             </a>
-            <a href={`/ja${pathname.substring(3)}${search}`}>
+            <a href={`/ja${pathWithoutLocale}${search}`}>
               <MuiMenuItem>日本語</MuiMenuItem>
             </a>
-            <a href={`/ko${pathname.substring(3)}${search}`}>
+            <a href={`/ko${pathWithoutLocale}${search}`}>
               <MuiMenuItem>한국어</MuiMenuItem>
             </a>
-            <a href={`/zh${pathname.substring(3)}${search}`}>
+            <a href={`/zh${pathWithoutLocale}${search}`}>
               <MuiMenuItem>简体中文</MuiMenuItem>
+            </a>
+            <a href={`/zh-tw${pathWithoutLocale}${search}`}>
+              <MuiMenuItem>繁體中文</MuiMenuItem>
             </a>
           </MuiMenuList>
         </Popover>

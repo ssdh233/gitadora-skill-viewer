@@ -46,14 +46,26 @@ const server = new ApolloServer({
 });
 server.applyMiddleware({ app });
 
+// the User Voice page was removed; send old links to the top page
+app.get("/:locale(en|ja|zh-tw|zh|ko)/uservoice", (req, res) => {
+  res.redirect(301, `/${req.params.locale}`);
+});
+
 // for react pages
-app.get("/:locale(en|ja|zh|ko)", reactRoute);
-app.get("/:locale(en|ja|zh|ko)/*", reactRoute);
+app.get("/:locale(en|ja|zh-tw|zh|ko)", reactRoute);
+app.get("/:locale(en|ja|zh-tw|zh|ko)/*", reactRoute);
+
+// map Accept-Language to one of our locales; Traditional Chinese tags go to zh-tw
+const TRADITIONAL_CHINESE = ["zh-TW", "zh-HK", "zh-MO", "zh-Hant"];
+function acceptedLocale(req) {
+  const lang = req.acceptsLanguages("ja", ...TRADITIONAL_CHINESE, "zh", "en", "ko");
+  return TRADITIONAL_CHINESE.includes(lang) ? "zh-tw" : lang;
+}
 
 // redirect if the first param is not language
 app.get("*", (req, res) => {
   const lang =
-    req.cookies.locale || req.acceptsLanguages("ja", "zh", "en", "ko") || "ja";
+    req.cookies.locale || acceptedLocale(req) || "ja";
 
   res.setHeader("Cache-Control", "public, max-age=0");
   if (req.url === "/") {

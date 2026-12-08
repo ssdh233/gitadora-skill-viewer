@@ -54,7 +54,7 @@
     },
     "voice": {
       "title": "各种意见和建议",
-      "desc1": "有什么意见，或者bug反馈的话欢迎在User Voice里留言！"
+      "desc1": "有什么意见，或者bug反馈的话欢迎在X上联系@gsvfunsite！"
     },
     "browser": {
       "title": "推荐浏览器"
@@ -69,15 +69,13 @@
     "yes": "好的",
     "no": "不用"
   },
-  "uservoice": {
-    "message": "有什么意见，或者bug反馈的话欢迎在这留言！"
-  },
   "list": {
     "title": "玩家列表",
     "searchPlaceholder": "搜索玩家名"
   },
   "kasegi": {
     "title": "赚分曲排行",
+    "desc": "GITADORA {type} {scope}玩家的赚分曲排行。",
     "songname": "曲名",
     "level": "level",
     "percent": "%",

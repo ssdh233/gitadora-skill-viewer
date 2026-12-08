@@ -5,217 +5,565 @@
     <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja"/>
     <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en"/>
     <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko"/>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/uservoice</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/uservoice"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/uservoice"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/uservoice"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/list</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/list"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/list"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/list"/>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave/list</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave/list"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave/list"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave/list"/>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/fuzzup/list</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/fuzzup/list"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/fuzzup/list"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/fuzzup/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/fuzzup/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/fuzzup/list"/>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/highvoltage/list</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/highvoltage/list"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/highvoltage/list"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/highvoltage/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/highvoltage/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/highvoltage/list"/>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/nextage/list</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/nextage/list"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/nextage/list"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/nextage/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/nextage/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/nextage/list"/>
   </url>
   <url>
     <loc>http://gsv.fun/ja/exchain/list</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/list"/>
     <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/list"/>
     <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/exchain/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/exchain/list"/>
   </url>
   <url>
     <loc>http://gsv.fun/ja/matixx/list</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/matixx/list"/>
     <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/matixx/list"/>
     <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/matixx/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/matixx/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/matixx/list"/>
   </url>
   <url>
     <loc>http://gsv.fun/ja/tbre/list</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/tbre/list"/>
     <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/tbre/list"/>
     <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/tbre/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/tbre/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/tbre/list"/>
   </url>
   <url>
     <loc>http://gsv.fun/ja/tb/list</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/tb/list"/>
     <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/tb/list"/>
     <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/tb/list"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/tb/list"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/tb/list"/>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/3000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/3000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/3000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/3000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/3000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/3000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/3000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/3000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/3000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/3000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/3000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/3000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/3000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/3000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/3000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/3000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/3000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/3000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/3000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/3000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/3500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/3500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/3500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/3500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/3250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/3250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/3250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/3250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/3250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/3250"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/3500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/3500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/3500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/3500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/3250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/3250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/3250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/3250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/3250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/3250"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/4000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/4000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/4000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/4000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/3500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/3500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/3500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/3500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/3500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/3500"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/4000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/4000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/4000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/4000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/3500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/3500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/3500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/3500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/3500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/3500"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/4500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/4500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/4500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/4500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/3750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/3750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/3750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/3750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/3750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/3750"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/4500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/4500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/4500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/4500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/3750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/3750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/3750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/3750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/3750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/3750"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/5000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/5000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/5000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/5000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/4000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/4000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/4000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/4000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/4000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/4000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/5000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/5000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/5000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/5000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/4000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/4000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/4000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/4000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/4000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/4000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/5500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/5500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/5500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/5500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/4250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/4250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/4250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/4250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/4250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/4250"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/5500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/5500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/5500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/5500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/4250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/4250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/4250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/4250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/4250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/4250"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/6000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/6000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/6000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/6000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/4500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/4500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/4500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/4500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/4500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/4500"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/6000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/6000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/6000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/6000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/4500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/4500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/4500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/4500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/4500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/4500"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/6500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/6500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/6500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/6500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/4750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/4750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/4750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/4750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/4750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/4750"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/6500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/6500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/6500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/6500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/4750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/4750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/4750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/4750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/4750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/4750"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/7000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/7000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/7000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/7000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/5000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/5000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/5000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/5000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/5000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/5000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/7000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/7000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/7000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/7000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/5000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/5000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/5000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/5000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/5000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/5000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/7500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/7500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/7500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/7500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/5250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/5250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/5250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/5250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/5250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/5250"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/7500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/7500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/7500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/7500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/5250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/5250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/5250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/5250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/5250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/5250"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/8000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/8000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/8000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/8000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/5500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/5500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/5500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/5500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/5500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/5500"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/8000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/8000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/8000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/8000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/5500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/5500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/5500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/5500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/5500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/5500"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/8500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/8500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/8500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/8500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/5750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/5750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/5750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/5750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/5750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/5750"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/8500</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/8500"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/8500"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/8500"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/5750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/5750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/5750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/5750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/5750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/5750"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/g/9000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/g/9000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/g/9000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/g/9000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/6000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/6000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/6000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/6000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/6000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/6000"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>http://gsv.fun/ja/exchain/kasegi/d/9000</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/exchain/kasegi/d/9000"/>
-    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/exchain/kasegi/d/9000"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/exchain/kasegi/d/9000"/>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/6000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/6000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/6000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/6000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/6000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/6000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/6250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/6250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/6250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/6250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/6250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/6250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/6250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/6250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/6250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/6250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/6250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/6250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/6500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/6500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/6500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/6500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/6500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/6500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/6500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/6500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/6500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/6500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/6500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/6500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/6750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/6750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/6750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/6750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/6750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/6750"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/6750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/6750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/6750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/6750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/6750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/6750"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/7000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/7000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/7000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/7000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/7000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/7000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/7000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/7000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/7000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/7000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/7000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/7000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/7250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/7250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/7250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/7250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/7250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/7250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/7250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/7250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/7250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/7250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/7250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/7250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/7500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/7500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/7500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/7500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/7500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/7500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/7500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/7500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/7500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/7500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/7500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/7500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/7750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/7750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/7750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/7750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/7750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/7750"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/7750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/7750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/7750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/7750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/7750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/7750"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/8000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/8000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/8000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/8000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/8000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/8000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/8000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/8000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/8000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/8000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/8000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/8000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/8250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/8250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/8250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/8250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/8250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/8250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/8250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/8250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/8250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/8250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/8250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/8250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/8500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/8500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/8500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/8500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/8500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/8500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/8500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/8500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/8500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/8500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/8500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/8500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/8750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/8750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/8750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/8750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/8750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/8750"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/8750</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/8750"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/8750"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/8750"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/8750"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/8750"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/9000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/9000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/9000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/9000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/9000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/9000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/9000</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/9000"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/9000"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/9000"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/9000"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/9000"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/9250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/9250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/9250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/9250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/9250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/9250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/9250</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/9250"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/9250"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/9250"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/9250"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/9250"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/g/9500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/g/9500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/g/9500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/g/9500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/g/9500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/g/9500"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>http://gsv.fun/ja/galaxywave_delta/kasegi/d/9500</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="http://gsv.fun/ja/galaxywave_delta/kasegi/d/9500"/>
+    <xhtml:link rel="alternate" hreflang="en" href="http://gsv.fun/en/galaxywave_delta/kasegi/d/9500"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="http://gsv.fun/zh/galaxywave_delta/kasegi/d/9500"/>
+    <xhtml:link rel="alternate" hreflang="zh-tw" href="http://gsv.fun/zh-tw/galaxywave_delta/kasegi/d/9500"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="http://gsv.fun/ko/galaxywave_delta/kasegi/d/9500"/>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>

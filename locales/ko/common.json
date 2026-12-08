@@ -8,7 +8,7 @@
     "desc": "기타도라 공식 사이트에서 스킬 데이터를 받아오거나, 스킬의 변화를 기록하거나, 자신의 스킬 표를 다른 사람에게 공유하는 사이트입니다.",
     "info": {
       "title": "공지사항",
-      "content0": "Added support for GALAXY WAVE DELTA.",
+      "content0": "GALAXY WAVE DELTA 버전에 대응했습니다.",
       "content2": "gsv.fun 사이트의 <a href='https://twitter.com/gsvfunsite'>트위터 계정</a>을 개설했습니다. 꼭 팔로우해주세요"
     }
   },
@@ -29,12 +29,12 @@
         "desc": "2. <strong>기타도라 공식 사이트에 로그인 하신 뒤</strong>, 1번에서 추가한 북마크를 클릭해 주세요.",
         "imgDesc1": "코나미 공식 사이트인지 꼭 확인하세요",
         "imgDesc2": "로그인 하신 뒤, 추가한 북마크를 클릭하세요",
-        "androidWorkaround": "If nothing happens after clicking the bookmark, your device might not support executing javascripts from bookmark (it usually happens on Android devices). If so, you could try<steps>123</steps>",
-        "androidWorkaroundStep1": "Copy the script above",
-        "androidWorkaroundStep2": "Go to GITADORA official site, then paste the script into address bar",
-        "androidWorkaroundStep3": "After pasting, add <code>javascript:</code> to the beginning of address bar <question>?</question>",
-        "androidWorkaroundStep4": "Press enter to execute the script",
-        "androidWorkaroundDesc": "Most of the browsers would remove <code>javascript:</code> while pasting to address bar, so you will need to add it back again. Skip this step if <code>javascript:</code> still exsits."
+        "androidWorkaround": "북마크를 클릭해도 아무 반응이 없다면, 사용 중인 기기가 북마크에서 자바스크립트를 실행하는 기능을 지원하지 않을 수 있습니다(주로 안드로이드 기기에서 발생합니다). 그런 경우에는 다음 방법을 시도해 보세요.<steps>123</steps>",
+        "androidWorkaroundStep1": "위의 스크립트를 복사하세요",
+        "androidWorkaroundStep2": "기타도라 공식 사이트로 이동한 뒤, 주소창에 스크립트를 붙여넣으세요",
+        "androidWorkaroundStep3": "붙여넣은 뒤, 주소창 맨 앞에 <code>javascript:</code>를 추가하세요 <question>?</question>",
+        "androidWorkaroundStep4": "엔터 키를 눌러 스크립트를 실행하세요",
+        "androidWorkaroundDesc": "대부분의 브라우저는 주소창에 붙여넣을 때 <code>javascript:</code>를 자동으로 지우기 때문에, 직접 다시 입력해야 합니다. 붙여넣은 뒤에도 <code>javascript:</code>가 남아 있다면 이 단계는 건너뛰세요."
       },
       "step3": {
         "desc": "3. 5~10초 정도 기다리시면, 업로드가 끝난 후 자동으로 스킬 페이지로 이동합니다. <strong>이 URL을 통해 다른 사람과 스킬 표를 공유하세요.</strong>",
@@ -54,14 +54,14 @@
     },
     "voice": {
       "title": "피드백",
-      "desc1": "버그를 찾으셨거나 새로운 기능에 대한 의견이 있으시다면, User Voice 페이지에 코멘트를 남겨주시면 감사하겠습니다."
+      "desc1": "버그를 찾으셨거나 새로운 기능에 대한 의견이 있으시다면, X의 @gsvfunsite로 편하게 연락해 주세요."
     },
     "browser": {
       "title": "추천 브라우저"
     },
     "oldLinks": {
-      "title": "Old Links",
-      "oldList": "Player list(old versions)"
+      "title": "이전 링크",
+      "oldList": "유저 일람(이전 버전)"
     }
   },
   "snackbar": {
@@ -69,15 +69,13 @@
     "yes": "예",
     "no": "아니오"
   },
-  "uservoice": {
-    "message": "버그를 찾으셨거나 새로운 기능에 대한 의견이 있으시다면, 코멘트를 남겨주시면 감사하겠습니다."
-  },
   "list": {
     "title": "유저 일람",
-    "searchPlaceholder": "Search by player name"
+    "searchPlaceholder": "플레이어 이름으로 검색"
   },
   "kasegi": {
     "title": " 스킬 곡 랭킹 |",
+    "desc": "기타도라 {type} {scope}대의 스킬 곡 랭킹입니다.",
     "songname": "곡명",
     "level": "레벨",
     "percent": "스킬 인 비율",
@@ -101,14 +99,14 @@
       "8500": "무지개",
       "9000": "무지개"
     },
-    "old": "song ranking(divided by 500)"
+    "old": "스킬 곡 랭킹(500 단위)"
   },
   "skill": {
     "title": "{name}님의 {type} 스킬 표",
     "aboutGsv": "gsv.fun에 대해서",
     "compareWithKasegi": "{scope}대에서 주로 스킬 인 하는 곡과 비교",
-    "saveSkill": "save current skill table",
-    "alreadySaved": "This skill table has already been saved.",
+    "saveSkill": "현재 스킬 표 저장",
+    "alreadySaved": "이 스킬 표는 이미 저장되어 있습니다.",
     "savedList": "스킬 이력",
     "latestSkill": "{name}님의 최근 스킬 표",
     "comparingWith": "{something}와 비교 중...",
