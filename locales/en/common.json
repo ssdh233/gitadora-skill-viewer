@@ -123,7 +123,15 @@
     "songName": "SONG",
     "level": "LEVEL",
     "achieve": "ACHIEVE",
-    "skillPoint": "SKILL"
+    "skillPoint": "SKILL",
+    "shareOnX": "Share on X",
+    "shareDialogCopying": "Copying the image...",
+    "shareDialogCopied": "The image has been copied. Open X and press Ctrl+V (⌘+V on Mac) in the post box to paste it.",
+    "shareDialogNoCopy": "This browser cannot copy images. Save the image, then attach it to your post on X.",
+    "shareDialogCancel": "Cancel",
+    "shareDialogSave": "Save image",
+    "shareDialogOpenX": "Open X",
+    "shareImageError": "Could not create the image"
   },
   "sharedSongs": {
     "title": "Song sharing",

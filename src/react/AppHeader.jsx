@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useContext } from "react";
 import styled from "styled-components";
 import { Link } from "react-router-dom";
 import { FormattedMessage, injectIntl } from "react-intl";
@@ -23,6 +23,7 @@ import Brightness4Icon from "@material-ui/icons/Brightness4";
 
 import { APP_VERSION, CURRENT_VERSION, CURRENT_VERSION_2, VERSION_NAME } from "../constants";
 import { withTheme } from "styled-components";
+import ThemeToggleContext from "./ThemeToggleContext.js";
 
 function AppHeader(props) {
   const [langAnchorEl, setLangAnchorEl] = useState();
@@ -40,9 +41,9 @@ function AppHeader(props) {
       params: { locale }
     },
     location: { search, pathname },
-    setThemeKey,
     theme
   } = props;
+  const toggleTheme = useContext(ThemeToggleContext);
 
   const isDark = theme.key === "dark";
 
@@ -66,16 +67,7 @@ function AppHeader(props) {
           <Link to={`/${locale}`}>Gitadora Skill Viewer</Link>
         </Title>
         <RightTopButtons>
-          <MuiIconButton
-            size={isPC ? undefined : "small"}
-            onClick={() =>
-              setThemeKey(key => {
-                const newThemeKey = key === "default" ? "dark" : "default";
-                document.cookie = `gsv_theme=${newThemeKey}; expires=Fri, 31 Dec 9999 23:59:59 GMT`;
-                return newThemeKey;
-              })
-            }
-          >
+          <MuiIconButton size={isPC ? undefined : "small"} onClick={toggleTheme}>
             {isDark ? (
               <BrightnessHighIcon fontSize={isPC ? undefined : "small"} />
             ) : (

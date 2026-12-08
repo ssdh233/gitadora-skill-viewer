@@ -124,7 +124,15 @@
     "songName": "曲名",
     "level": "レベル",
     "achieve": "達成率",
-    "skillPoint": "スキル"
+    "skillPoint": "スキル",
+    "shareOnX": "Xで共有",
+    "shareDialogCopying": "画像をコピーしています...",
+    "shareDialogCopied": "画像をコピーしました。Xの投稿画面を開いて、投稿欄で Ctrl+V（Macは ⌘+V）を押すと画像を貼り付けられます。",
+    "shareDialogNoCopy": "このブラウザでは画像をコピーできません。画像を保存してから、Xの投稿画面で添付してください。",
+    "shareDialogCancel": "キャンセル",
+    "shareDialogSave": "画像を保存",
+    "shareDialogOpenX": "Xを開く",
+    "shareImageError": "画像を作れませんでした"
   },
   "sharedSongs": {
     "title": "解禁曲シェア",

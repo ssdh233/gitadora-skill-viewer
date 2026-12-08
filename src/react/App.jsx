@@ -13,6 +13,7 @@ import SkillPageContainer, { SavedSkillPageContainer } from "./SkillPage";
 import SharedSongsPage from "./SharedSongsPage";
 import ErrorListPage from "./ErrorListPage";
 import VersionPage from "./VersionPage";
+import ThemeToggleContext from "./ThemeToggleContext.js";
 import theme from "../theme.js";
 import { Helmet } from "react-helmet";
 import { ThemeProvider as MuiThemeProvider } from "@material-ui/styles";
@@ -20,6 +21,13 @@ import { createTheme } from "@material-ui/core";
 
 function App({ initialThemeKey = "default" }) {
   const [themeKey, setThemeKey] = useState(initialThemeKey);
+
+  const toggleTheme = () =>
+    setThemeKey(key => {
+      const newThemeKey = key === "default" ? "dark" : "default";
+      document.cookie = `gsv_theme=${newThemeKey}; expires=Fri, 31 Dec 9999 23:59:59 GMT`;
+      return newThemeKey;
+    });
 
   useEffect(() => {
     const jssStyles = document.getElementById("jss-server-side");
@@ -30,17 +38,18 @@ function App({ initialThemeKey = "default" }) {
 
   return (
     <ThemeProvider theme={theme[themeKey]}>
-      <MuiThemeProvider
-        theme={createTheme({
-          palette: {
-            type: themeKey === "dark" ? "dark" : "light"
-          }
-        })}
-      >
-        <Background>
-          <MainContainer>
-            <Helmet>
-              <style>{`
+      <ThemeToggleContext.Provider value={toggleTheme}>
+        <MuiThemeProvider
+          theme={createTheme({
+            palette: {
+              type: themeKey === "dark" ? "dark" : "light"
+            }
+          })}
+        >
+          <Background>
+            <MainContainer>
+              <Helmet>
+                <style>{`
               a {
                 color: ${theme[themeKey].link};
                 text-decoration: none;
@@ -65,25 +74,26 @@ function App({ initialThemeKey = "default" }) {
                 }
               }
             `}</style>
-            </Helmet>
-            <Route path="/:locale" component={props => <AppHeader {...props} setThemeKey={setThemeKey} />} />
-            <Switch>
-              <Route exact path="/:locale" component={IndexPage} />
-              <Route exact path="/:locale/uservoice" component={UserVoicePage} />
-              <Route exact path="/:locale/errorlist" component={ErrorListPage} />
-              <Route exact path="/:locale/version" component={VersionPage} />
-              <Route exact path="/:locale/:version/kasegi/:type/:scope" component={KasegiNewPage} />
-              <Route exact path="/:locale/:version/kasegi_old" component={KasegiIndexPage} />
-              <Route exact path="/:locale/:version/kasegi_old/:type/:scope" component={KasegiPage} />
-              <Route exact path="/:locale/:version/list" component={ListPage} />
-              <Route exact path="/:locale/:version/userlist" component={props => <ListPage {...props} isAdmin />} />
-              <Route exact path="/:locale/:version/:skillId/p" component={SavedSkillPageContainer} />
-              <Route exact path="/:locale/:version/:playerId/:type" component={SkillPageContainer} />
-              <Route exact path="/:locale/shared/:type" component={SharedSongsPage} />
-            </Switch>
-          </MainContainer>
-        </Background>
-      </MuiThemeProvider>
+              </Helmet>
+              <Route path="/:locale" component={AppHeader} />
+              <Switch>
+                <Route exact path="/:locale" component={IndexPage} />
+                <Route exact path="/:locale/uservoice" component={UserVoicePage} />
+                <Route exact path="/:locale/errorlist" component={ErrorListPage} />
+                <Route exact path="/:locale/version" component={VersionPage} />
+                <Route exact path="/:locale/:version/kasegi/:type/:scope" component={KasegiNewPage} />
+                <Route exact path="/:locale/:version/kasegi_old" component={KasegiIndexPage} />
+                <Route exact path="/:locale/:version/kasegi_old/:type/:scope" component={KasegiPage} />
+                <Route exact path="/:locale/:version/list" component={ListPage} />
+                <Route exact path="/:locale/:version/userlist" component={props => <ListPage {...props} isAdmin />} />
+                <Route exact path="/:locale/:version/:skillId/p" component={SavedSkillPageContainer} />
+                <Route exact path="/:locale/:version/:playerId/:type" component={SkillPageContainer} />
+                <Route exact path="/:locale/shared/:type" component={SharedSongsPage} />
+              </Switch>
+            </MainContainer>
+          </Background>
+        </MuiThemeProvider>
+      </ThemeToggleContext.Provider>
     </ThemeProvider>
   );
 }

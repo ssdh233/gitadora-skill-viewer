@@ -15,7 +15,7 @@ const htmlTemplate = ({
     <link rel="preload" href="https://unpkg.com/react-table@6.8.6/react-table.css" as="style">
     <link rel="preload" href="${bundlePath}" as="script" />
     <link rel="stylesheet" href="https://unpkg.com/react-table@6.8.6/react-table.css" />
-    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Andada" />
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Andada|Source+Code+Pro:700" />
     ${helmet.title.toString()}
     ${helmet.meta.toString()}
     ${helmet.link.toString()}
