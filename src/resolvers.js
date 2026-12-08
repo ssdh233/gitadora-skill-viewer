@@ -100,27 +100,6 @@ module.exports = {
       const result = await pg.query(sql);
       return result.rows;
     },
-    sharedSongSuggestions: async (_, { type }) => {
-      const result = await pg.query(
-        `SELECT "songName" FROM shared_songs WHERE type='${type}' AND version='${CURRENT_VERSION}' ORDER BY count desc;`
-      );
-      const allSuggestions = result.rows;
-
-      return allSuggestions.map(suggestion => suggestion.songName);
-    },
-    sharedSongs: async (_, { input, type }) => {
-      if (!input) return null;
-
-      pg.query(
-        `UPDATE shared_songs SET count = count + 1 WHERE "songName"=$$${input}$$ AND version='${CURRENT_VERSION}' AND type='${type}';`
-      );
-
-      const result = await pg.query(
-        `select * from skill where version='${CURRENT_VERSION}' and "sharedSongs"->>'${type}' LIKE $$%${input}%$$ ORDER BY "updateDate" DESC LIMIT 20;`
-      );
-
-      return result.rows;
-    },
     errors: async () => {
       const result = await pg.query(`SELECT * FROM errorReports ORDER BY "date" DESC LIMIT 100;`);
       return result.rows;

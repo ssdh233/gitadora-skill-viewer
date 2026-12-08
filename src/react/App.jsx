@@ -9,7 +9,6 @@ import KasegiIndexPage from "./KasegiPage/KasegiIndexPage.jsx";
 import KasegiNewPage from "./KasegiNewPage";
 import ListPage from "./ListPage";
 import SkillPageContainer, { SavedSkillPageContainer } from "./SkillPage";
-import SharedSongsPage from "./SharedSongsPage";
 import ErrorListPage from "./ErrorListPage";
 import VersionPage from "./VersionPage";
 import ThemeToggleContext from "./ThemeToggleContext.js";
@@ -86,7 +85,6 @@ function App({ initialThemeKey = "default" }) {
                 <Route exact path="/:locale/:version/userlist" component={props => <ListPage {...props} isAdmin />} />
                 <Route exact path="/:locale/:version/:skillId/p" component={SavedSkillPageContainer} />
                 <Route exact path="/:locale/:version/:playerId/:type" component={SkillPageContainer} />
-                <Route exact path="/:locale/shared/:type" component={SharedSongsPage} />
               </Switch>
             </MainContainer>
           </Background>

@@ -60,12 +60,12 @@ function ListPage(props) {
       }
     },
     {
-      Header: "Name",
+      Header: intl.formatMessage({ id: "list.name" }),
       accessor: "playerName",
       minWidth: 144
     },
     {
-      Header: "Guitar",
+      Header: intl.formatMessage({ id: "list.guitar" }),
       accessor: "guitarSkillPoint",
       maxWidth: props.mediaQuery === "sp" ? 70 : 90,
       sortMethod: (a, b) => Number(a) - Number(b),
@@ -79,7 +79,7 @@ function ListPage(props) {
       )
     },
     {
-      Header: "Drum",
+      Header: intl.formatMessage({ id: "list.drum" }),
       accessor: "drumSkillPoint",
       maxWidth: props.mediaQuery === "sp" ? 70 : 90,
       sortMethod: (a, b) => Number(a) - Number(b),
@@ -90,7 +90,7 @@ function ListPage(props) {
       )
     },
     {
-      Header: "Total",
+      Header: intl.formatMessage({ id: "list.total" }),
       accessor: "totalSkillPoint",
       maxWidth: props.mediaQuery === "sp" ? 70 : 90,
       sortMethod: (a, b) => Number(a) - Number(b),
@@ -104,7 +104,7 @@ function ListPage(props) {
       )
     },
     {
-      Header: "Last Update",
+      Header: intl.formatMessage({ id: "list.lastUpdate" }),
       accessor: "updateDate",
       width: 145
     }
@@ -114,7 +114,7 @@ function ListPage(props) {
     columns = [
       ...columns,
       {
-        Header: "Count",
+        Header: intl.formatMessage({ id: "list.count" }),
         accessor: "updateCount",
         minWidth: 30
       }

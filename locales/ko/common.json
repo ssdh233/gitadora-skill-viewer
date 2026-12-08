@@ -75,7 +75,13 @@
   },
   "list": {
     "title": "유저 일람",
-    "searchPlaceholder": "플레이어 이름으로 검색"
+    "searchPlaceholder": "플레이어 이름으로 검색",
+    "name": "Name",
+    "guitar": "Guitar",
+    "drum": "Drum",
+    "total": "Total",
+    "lastUpdate": "Last Update",
+    "count": "Count"
   },
   "kasegi": {
     "title": " 스킬 곡 랭킹 |",
@@ -103,7 +109,8 @@
       "8500": "무지개",
       "9000": "무지개"
     },
-    "old": "스킬 곡 랭킹(500 단위)"
+    "old": "스킬 곡 랭킹(500 단위)",
+    "oldVersionWarning": "⚠️ 이전 버전의 정보입니다. 최신 스킬 곡 정보는 <a>여기</a>에서 확인하세요."
   },
   "skill": {
     "title": "{name}님의 {type} 스킬 표",
@@ -133,26 +140,14 @@
     "shareDialogCancel": "취소",
     "shareDialogSave": "이미지 저장",
     "shareDialogOpenX": "X 열기",
-    "shareImageError": "이미지를 만들 수 없습니다"
+    "shareImageError": "이미지를 만들 수 없습니다",
+    "updatedAt": "업데이트 일시: {date}",
+    "savedListNo": "No.",
+    "savedListSkill": "SKILL",
+    "savedListDate": "DATE"
   },
-  "sharedSongs": {
-    "title": "곡 공유",
-    "desc": "'프렌드에게 추천(フレンドにオススメ)' 기능을 통해 자신이 해금한 곡을 공유하고, 해금하지 못한 곡을 공유 받을 수 있는 기능입니다.",
-    "noResults": "찾을 수 없습니다. 아래의 게시판에서 곡을 공유해줄 수 있는 사람을 찾아보세요.",
-    "forum": "게시판",
-    "forumDesc": "이곳에서 곡을 공유해줄 수 있는 사람을 찾아보세요.",
-    "howToUse": {
-      "title": "사용법",
-      "step1": "<strong>기타/드럼 중 어느 쪽인지 고른 뒤</strong>, 이름으로 곡을 검색하세요.",
-      "step2": "기타도라 공식 사이트의 <a>フレンド編集</a> 페이지에서, <strong>기타/드럼 중 어느 쪽인지 고른 뒤</strong>, 기타도라 ID를 통해서 해당 곡을 공유하고 있는 사람을 검색해 프렌드로 추가하세요.",
-      "step3": "이제 오락실에서 공유받은 미해금 곡을 플레이할 수 있습니다! 하지만 <strong>한 쪽에서만 프렌드로 등록되어 있는 경우 공유 중인 5개의 곡 중 무작위로 3곡만 선택</strong>되므로, 한 곡을 매번 플레이하고 싶다면 그 곡을 갖고 있는 사람 여럿을 프렌드로 추가하는 것을 권장합니다."
-    },
-    "howToShare": {
-      "title": "곡을 공유하는 법",
-      "desc1": "기타도라 공식 사이트의 <a>『フレンドにオススメ』編集</a> 페이지에서 곡을 등록한 뒤, 평소대로 스킬 데이터를 업로드하시면 자동으로 이 페이지에 정보가 업데이트됩니다.",
-      "desc2": "(스킬 데이터를 업로드하는 방법은, <internallink>홈페이지</internallink>의 사용법을 참고해주세요)",
-      "ps1": "공식적으로 <strong>서로 프렌드로 등록하지 않는 한 플레이마다 랜덤으로 5곡 중 3곡만 공유받게 됩니다</strong>.",
-      "ps2": "<strong>드럼과 기타는 별도로 공유곡을 지정하기 때문에</strong>, 한쪽에서 공유 중이더라도 다른 쪽에서는 공유 중이지 않을 수 있습니다."
-    }
+  "menu": {
+    "drum": "Drum",
+    "guitar": "Guitar"
   }
 }

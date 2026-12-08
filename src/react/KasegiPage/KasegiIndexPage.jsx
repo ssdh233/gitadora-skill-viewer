@@ -31,8 +31,12 @@ function KasegiIndexPage(props) {
             zIndex: 1
           }}
         >
-          <MuiListSubHeader component="div">Drum</MuiListSubHeader>
-          <MuiListSubHeader component="div">Guitar</MuiListSubHeader>
+          <MuiListSubHeader component="div">
+            <FormattedMessage id="menu.drum" />
+          </MuiListSubHeader>
+          <MuiListSubHeader component="div">
+            <FormattedMessage id="menu.guitar" />
+          </MuiListSubHeader>
         </div>
         <div
           style={{

@@ -59,8 +59,12 @@ class KasegiPage extends React.Component {
                 margin: "24px 0"
               }}
             >
-              ⚠️古いバージョンの情報です。最新の稼ぎ曲の情報は
-              <a href={`/${locale}/${CURRENT_VERSION}/kasegi/${type}/${scope}`}>こちら</a>
+              <FormattedMessage
+                id="kasegi.oldVersionWarning"
+                values={{
+                  a: content => <a href={`/${locale}/${CURRENT_VERSION}/kasegi/${type}/${scope}`}>{content}</a>
+                }}
+              />
             </blockquote>
           )}
           {comparedSkillData && (
