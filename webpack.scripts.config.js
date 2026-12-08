@@ -36,11 +36,11 @@ var createScriptsConfig = (version, flag) => ({
           ? '"http://127.0.0.1:5000"'
           : flag === "dev"
           ? '"//gitadora-skill-viewer-dev.herokuapp.com"'
-          : '"http://gsv.fun"',
+          : '"https://gsv.fun"',
       "process.env.SCRIPT_DOMAIN":
         flag === "local"
           ? '"http://127.0.0.1:5000"'
-          : '"//gitadora-skill-viewer.herokuapp.com"',
+          : '"//gsv.fun"',
       "process.env.VERSION":
         version === "latest" ? `"${CURRENT_VERSION}"` : `"${version}"`
     })

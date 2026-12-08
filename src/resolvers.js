@@ -1,5 +1,5 @@
 const pg = require("./modules/pg");
-const { CURRENT_VERSION } = require("./constants");
+const { APP_VERSION, CURRENT_VERSION } = require("./constants");
 
 // Provide resolver functions for your schema fields
 module.exports = {
@@ -124,7 +124,15 @@ module.exports = {
     errors: async () => {
       const result = await pg.query(`SELECT * FROM errorReports ORDER BY "date" DESC LIMIT 100;`);
       return result.rows;
-    }
+    },
+    serverInfo: () => ({
+      appVersion: APP_VERSION,
+      // RUNTIME is set in deploy/docker-compose.yml; Heroku always sets DYNO
+      runtime: process.env.RUNTIME || (process.env.DYNO ? "heroku" : "unknown"),
+      // IMAGE_TAG: git sha written by the EC2 deploy workflow.
+      // HEROKU_SLUG_COMMIT: only with Heroku's runtime-dyno-metadata enabled
+      commit: process.env.IMAGE_TAG || process.env.HEROKU_SLUG_COMMIT || null
+    })
   },
   Mutation: {
     upload: async (_, { version, data }) => {
