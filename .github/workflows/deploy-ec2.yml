@@ -5,13 +5,13 @@ name: Deploy to EC2
 # No SSH and no AWS access keys: AWS access is a GitHub OIDC role that may only
 # send commands to that one instance.
 #
-# Heroku keeps deploying from develop as before, so both run the same commit.
+# A merge to develop is a production release (no staging step). The AWS role
+# only trusts develop, so a manual run from another branch fails to assume it.
 
 on:
   push:
     branches:
       - develop
-      - feature/ec2-deploy
   workflow_dispatch:
 
 concurrency:
