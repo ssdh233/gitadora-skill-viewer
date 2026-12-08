@@ -169,11 +169,7 @@ function AppHeader(props) {
             </div>
           </List>
         </Popover>
-        <MuiButton
-          size={isPC ? undefined : "small"}
-          id="list-button"
-          onClick={event => setUserAnchorEl(event.target)}
-        >
+        <MuiButton size={isPC ? undefined : "small"} id="list-button" onClick={event => setUserAnchorEl(event.target)}>
           <FormatListBulleted fontSize={isPC ? undefined : "small"} />
           <ButtonLabel>
             <FormattedMessage id="list.title" />
