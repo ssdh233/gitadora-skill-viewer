@@ -7,7 +7,7 @@ module.exports = {
   },
   overrides: [
     {
-      files: ["src/react/**/*.jsx", "src/**/*.js", "app.js", "webpack.*.js"],
+      files: ["src/react/**/*.jsx", "src/**/*.js", "app.js", "dev.js", "webpack.*.js"],
       parser: "babel-eslint",
       env: {
         browser: true,

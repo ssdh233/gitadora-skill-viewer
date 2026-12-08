@@ -6,6 +6,7 @@
   },
   "main": "app.js",
   "scripts": {
+    "dev": "node dev.js",
     "heroku-postbuild": "npm run build:prod && npm run build:scripts:prod",
     "build:client": "webpack-dev-server --config webpack.client.config.js",
     "build:server": "webpack --watch --config webpack.server.config.js",
@@ -88,14 +89,5 @@
     "webpack-cli": "^3.1.2",
     "webpack-manifest-plugin": "^2.0.4",
     "webpack-node-externals": "^3.0.0"
-  },
-  "nodemonConfig": {
-    "ignore": [
-      "src/react/*"
-    ],
-    "events": {
-      "restart": "./node_modules/.bin/kill-port 5000",
-      "crash": "./node_modules/.bin/kill-port 5000"
-    }
   }
 }
