@@ -8,6 +8,9 @@ RUN npm ci
 
 COPY . .
 ENV NODE_ENV=production
+# .git is not in the build context; the app version is this sha (appVersion.js)
+ARG GIT_COMMIT
+ENV GIT_COMMIT=$GIT_COMMIT
 RUN npm run build:prod && npm run build:scripts:prod
 
 # ---- runtime stage ----

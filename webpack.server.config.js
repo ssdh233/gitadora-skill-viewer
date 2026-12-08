@@ -1,5 +1,7 @@
 require("dotenv").config();
 const path = require("path");
+const webpack = require("webpack");
+const getAppVersion = require("./appVersion");
 const nodeExternals = require("webpack-node-externals");
 
 const SRC_DIR = path.resolve(__dirname, "src");
@@ -15,6 +17,7 @@ const serverConfig = {
     path: __dirname,
     filename: "app.dist.js"
   },
+  plugins: [new webpack.DefinePlugin({ __APP_VERSION__: JSON.stringify(getAppVersion()) })],
   module: {
     rules: [
       {

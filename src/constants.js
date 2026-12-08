@@ -1,4 +1,7 @@
-const APP_VERSION = "v1.42.2";
+// short git commit hash, defined by webpack at build time (see appVersion.js).
+// Plain node (webpack configs, sitemap job) has no __APP_VERSION__.
+// eslint-disable-next-line no-undef
+const APP_VERSION = typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "dev";
 
 const ALL_VERSIONS = [
   "galaxywave_delta",
