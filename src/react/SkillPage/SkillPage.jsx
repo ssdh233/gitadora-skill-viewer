@@ -138,7 +138,9 @@ function SkillPage(props) {
               song: formatMessage({ id: "skill.songName" }),
               level: formatMessage({ id: "skill.level" }),
               achieve: formatMessage({ id: "skill.achieve" }),
-              skill: formatMessage({ id: "skill.skillPoint" })
+              skill: formatMessage({ id: "skill.skillPoint" }),
+              // same text as the date under the table
+              updatedAt: formatMessage({ id: "skill.updatedAt" }, { date: updateDate })
             }
           }}
         />
