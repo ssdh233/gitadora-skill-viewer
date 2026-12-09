@@ -110,7 +110,7 @@
       "9000": "虹ネ"
     },
     "old": "稼ぎ曲リスト（500単位区切り）",
-    "oldVersionWarning": "⚠️古いバージョンの情報です。最新の稼ぎ曲の情報は<a>こちら</a>"
+    "oldVersionWarning": "⚠️古いバージョン（{oldVersion}）の情報です。最新（{currentVersion}）の稼ぎ曲の情報は<a>こちら</a>"
   },
   "skill": {
     "title": "{name}さんの{type}スキル",

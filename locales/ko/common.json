@@ -110,7 +110,7 @@
       "9000": "무지개"
     },
     "old": "스킬 곡 랭킹(500 단위)",
-    "oldVersionWarning": "⚠️ 이전 버전의 정보입니다. 최신 스킬 곡 정보는 <a>여기</a>에서 확인하세요."
+    "oldVersionWarning": "⚠️ 이전 버전({oldVersion})의 정보입니다. 최신({currentVersion}) 스킬 곡 정보는 <a>여기</a>에서 확인하세요."
   },
   "skill": {
     "title": "{name}님의 {type} 스킬 표",

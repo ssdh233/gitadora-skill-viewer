@@ -110,7 +110,7 @@
       "9000": "虹名"
     },
     "old": "賺分曲排行(以500分為區間)",
-    "oldVersionWarning": "⚠️這是舊版本的資訊。最新的賺分曲資訊請看<a>這裡</a>"
+    "oldVersionWarning": "⚠️這是舊版本（{oldVersion}）的資訊。最新（{currentVersion}）的賺分曲資訊請看<a>這裡</a>"
   },
   "skill": {
     "title": "{name}的{type} skill表",

@@ -1,4 +1,4 @@
-const { CURRENT_VERSION } = require("../constants");
+const { CURRENT_VERSION, CURRENT_VERSION_2 } = require("../constants");
 const pg = require("../modules/pg");
 
 function isValidSkillData(skillData) {
@@ -108,7 +108,7 @@ async function kasegi({ version, type }) {
   });
 
   const kasegiResult = extractKasegiResult(gatheredKasegiResult);
-  Object.keys(kasegiResult).forEach(async skillLevel => {
+  for (const skillLevel of Object.keys(kasegiResult)) {
     const result = kasegiResult[skillLevel];
 
     const listHotString = JSON.stringify(result.hot);
@@ -117,9 +117,9 @@ async function kasegi({ version, type }) {
     const sql = `
             do $sql$
               begin
-                update kasegi set list_hot=$$${listHotString}$$, list_other=$$${listOtherString}$$, count=$$${count}$$ where version=$$${version}$$ and type=$$${type}$$ and scope=${skillLevel};
+                update kasegi set list_hot=$$${listHotString}$$, list_other=$$${listOtherString}$$, count=$$${count}$$, updated_at=now() where version=$$${version}$$ and type=$$${type}$$ and scope=${skillLevel};
                 IF NOT FOUND THEN
-                  insert into kasegi values ($$${version}$$,$$${type}$$,${skillLevel},$$${listHotString}$$,$$${listOtherString}$$,${count});
+                  insert into kasegi (version, type, scope, list_hot, list_other, count, updated_at) values ($$${version}$$,$$${type}$$,${skillLevel},$$${listHotString}$$,$$${listOtherString}$$,${count},now());
                 END IF;
               end
             $sql$
@@ -127,19 +127,21 @@ async function kasegi({ version, type }) {
 
     await pg.query(sql);
     console.log(`Update kasegi data successfully for ${version} ${type} ${skillLevel} `);
-  });
+  }
 }
 
 module.exports = {
-  job: () => {
-    kasegi({
-      version: CURRENT_VERSION,
-      type: "guitar"
-    });
-    kasegi({
-      version: CURRENT_VERSION,
-      type: "drum"
-    });
+  // Run one version/type at a time: each run loads the whole version's skill table into memory.
+  job: async () => {
+    for (const version of [CURRENT_VERSION, CURRENT_VERSION_2]) {
+      for (const type of ["guitar", "drum"]) {
+        try {
+          await kasegi({ version, type });
+        } catch (e) {
+          console.error(`kasegi job failed for ${version} ${type}`, e);
+        }
+      }
+    }
   },
   // every day 20:00 UTC = 5:00 JST
   cronSchedule: "0 0 20 * * *"

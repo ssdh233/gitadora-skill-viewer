@@ -110,7 +110,7 @@
       "9000": "Rainbow"
     },
     "old": "song ranking(divided by 500)",
-    "oldVersionWarning": "⚠️ This is data from an old version. See the latest song ranking <a>here</a>."
+    "oldVersionWarning": "⚠️ This is data from an old version ({oldVersion}). See the latest ({currentVersion}) song ranking <a>here</a>."
   },
   "skill": {
     "title": "{name}'s skill table",

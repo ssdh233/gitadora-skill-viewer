@@ -84,6 +84,7 @@ const typeDefs = gql`
     type: GameType
     scope: Int
     count: Int
+    updatedAt: String
     hot: [KasegiRecord]
     other: [KasegiRecord]
   }
