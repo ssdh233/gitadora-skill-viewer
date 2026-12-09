@@ -1,6 +1,16 @@
 const pg = require("./modules/pg");
 const { APP_VERSION, CURRENT_VERSION } = require("./constants");
 
+// "YYYY/MM/DD HH:mm" in JST, the same shape as skill updateDate. null when the row has no timestamp yet.
+function formatJstDate(date) {
+  if (!date) return null;
+  const jst = new Date(new Date(date).getTime() + 9 * 60 * 60 * 1000);
+  const pad = n => String(n).padStart(2, "0");
+  return `${jst.getUTCFullYear()}/${pad(jst.getUTCMonth() + 1)}/${pad(jst.getUTCDate())} ${pad(
+    jst.getUTCHours()
+  )}:${pad(jst.getUTCMinutes())}`;
+}
+
 // Provide resolver functions for your schema fields
 module.exports = {
   GameType: {
@@ -47,6 +57,7 @@ module.exports = {
           type,
           scope,
           count,
+          updatedAt: formatJstDate(kasegiResult.updated_at),
           hot: kasegiListHot,
           other: kasegiListOther
         };
@@ -79,6 +90,7 @@ module.exports = {
           type,
           scope,
           count,
+          updatedAt: formatJstDate(kasegiResult.updated_at),
           hot: kasegiListHot,
           other: kasegiListOther
         };
@@ -98,27 +110,6 @@ module.exports = {
     savedSkills: async (_, { playerId, version, type }) => {
       const sql = `select "skillId", "playerName", "skillPoint", "updateDate" from skillp where "playerId"=${playerId} and "version"='${version}' and type='${type}' order by "updateDate" asc;`;
       const result = await pg.query(sql);
-      return result.rows;
-    },
-    sharedSongSuggestions: async (_, { type }) => {
-      const result = await pg.query(
-        `SELECT "songName" FROM shared_songs WHERE type='${type}' AND version='${CURRENT_VERSION}' ORDER BY count desc;`
-      );
-      const allSuggestions = result.rows;
-
-      return allSuggestions.map(suggestion => suggestion.songName);
-    },
-    sharedSongs: async (_, { input, type }) => {
-      if (!input) return null;
-
-      pg.query(
-        `UPDATE shared_songs SET count = count + 1 WHERE "songName"=$$${input}$$ AND version='${CURRENT_VERSION}' AND type='${type}';`
-      );
-
-      const result = await pg.query(
-        `select * from skill where version='${CURRENT_VERSION}' and "sharedSongs"->>'${type}' LIKE $$%${input}%$$ ORDER BY "updateDate" DESC LIMIT 20;`
-      );
-
       return result.rows;
     },
     errors: async () => {

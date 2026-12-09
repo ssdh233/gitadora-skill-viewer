@@ -187,7 +187,9 @@ function SkillPage(props) {
         />
       )}
       <BottomDiv>
-        <span>Updated at {updateDate}</span>
+        <span>
+          <FormattedMessage id="skill.updatedAt" values={{ date: updateDate }} />
+        </span>
         <Link to={`/${locale}`}>
           <FormattedMessage id="skill.aboutGsv" />
         </Link>
@@ -269,9 +271,15 @@ function SkillPage(props) {
                   </caption>
                   <thead>
                     <tr>
-                      <SavedListTableTh>No.</SavedListTableTh>
-                      <SavedListTableTh>SKILL</SavedListTableTh>
-                      <SavedListTableTh>DATE</SavedListTableTh>
+                      <SavedListTableTh>
+                        <FormattedMessage id="skill.savedListNo" />
+                      </SavedListTableTh>
+                      <SavedListTableTh>
+                        <FormattedMessage id="skill.savedListSkill" />
+                      </SavedListTableTh>
+                      <SavedListTableTh>
+                        <FormattedMessage id="skill.savedListDate" />
+                      </SavedListTableTh>
                       <SavedListTableTh />
                     </tr>
                   </thead>

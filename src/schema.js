@@ -8,8 +8,6 @@ const typeDefs = gql`
     kasegiNew(scope: Int, type: GameType, version: Version): Kasegi
     savedSkill(skillId: Int, type: GameType, version: Version): SavedSkill
     savedSkills(playerId: Int, type: GameType, version: Version): [SavedSkill]
-    sharedSongSuggestions(type: GameType): [String]
-    sharedSongs(input: String, type: GameType): [User]
     errors: [Error]
     serverInfo: ServerInfo
   }
@@ -86,6 +84,7 @@ const typeDefs = gql`
     type: GameType
     scope: Int
     count: Int
+    updatedAt: String
     hot: [KasegiRecord]
     other: [KasegiRecord]
   }

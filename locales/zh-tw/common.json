@@ -75,7 +75,13 @@
   },
   "list": {
     "title": "玩家列表",
-    "searchPlaceholder": "搜尋玩家名稱"
+    "searchPlaceholder": "搜尋玩家名稱",
+    "name": "Name",
+    "guitar": "Guitar",
+    "drum": "Drum",
+    "total": "Total",
+    "lastUpdate": "Last Update",
+    "count": "Count"
   },
   "kasegi": {
     "title": "賺分曲排行",
@@ -103,7 +109,8 @@
       "8500": "虹名",
       "9000": "虹名"
     },
-    "old": "賺分曲排行(以500分為區間)"
+    "old": "賺分曲排行(以500分為區間)",
+    "oldVersionWarning": "⚠️這是舊版本（{oldVersion}）的資訊。最新（{currentVersion}）的賺分曲資訊請看<a>這裡</a>"
   },
   "skill": {
     "title": "{name}的{type} skill表",
@@ -133,26 +140,14 @@
     "shareDialogCancel": "取消",
     "shareDialogSave": "儲存圖片",
     "shareDialogOpenX": "開啟X",
-    "shareImageError": "無法產生圖片"
+    "shareImageError": "無法產生圖片",
+    "updatedAt": "更新時間：{date}",
+    "savedListNo": "No.",
+    "savedListSkill": "SKILL",
+    "savedListDate": "DATE"
   },
-  "sharedSongs": {
-    "title": "解禁曲分享",
-    "desc": "本頁面為GITADORA官方的「推薦給好友（フレンドにオススメ）」功能提供搜尋平台，讓你能遊玩尚未解禁的歌曲。",
-    "noResults": "找不到這首歌。試試在下面的留言板徵求吧～",
-    "forum": "留言板",
-    "forumDesc": "可以在這裡徵求願意分享歌曲的玩家",
-    "howToUse": {
-      "title": "使用方法",
-      "step1": "<strong>先選擇機種</strong>，再用曲名搜尋想要的歌曲",
-      "step2": "在官方網站的<a>フレンド編集</a>頁面，<strong>選擇對應的機種後</strong>，用GITADORA ID搜尋擁有這首歌的玩家並加為好友",
-      "step3": "接著到遊樂場就可以玩了！但要注意，沒有互相加好友的話<strong>只會從分享的5首歌中隨機出現3首</strong>，可能要多試幾次才會出現～（如果有特別想玩的歌，建議多加幾位擁有該曲的好友以提高出現機率）"
-    },
-    "howToShare": {
-      "title": "分享歌曲的方法",
-      "desc1": "在官方網站的<a>『フレンドにオススメ』編集</a>頁面登錄歌曲，然後像平常一樣上傳skill資料，本頁面就會自動更新！",
-      "desc2": "（上傳skill資料的方法，請參考<internallink>本站首頁</internallink>的使用方法）",
-      "ps1": "根據官方規定，沒有互相加好友的話<strong>每次遊玩只會從5首歌中隨機分享3首</strong>。",
-      "ps2": "請注意，<strong>吉他和鼓的分享歌曲是分開設定的</strong>，在其中一邊分享的歌曲不一定會在另一邊分享。"
-    }
+  "menu": {
+    "drum": "Drum",
+    "guitar": "Guitar"
   }
 }

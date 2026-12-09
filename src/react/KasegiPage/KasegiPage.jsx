@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet";
 import { injectIntl, FormattedMessage } from "react-intl";
 
 import KasegiTable from "./KasegiTable.jsx";
-import { CURRENT_VERSION } from "../../constants.js";
+import { CURRENT_VERSION, VERSION_NAME } from "../../constants.js";
 
 class KasegiPage extends React.Component {
   render() {
@@ -59,8 +59,14 @@ class KasegiPage extends React.Component {
                 margin: "24px 0"
               }}
             >
-              ⚠️古いバージョンの情報です。最新の稼ぎ曲の情報は
-              <a href={`/${locale}/${CURRENT_VERSION}/kasegi/${type}/${scope}`}>こちら</a>
+              <FormattedMessage
+                id="kasegi.oldVersionWarning"
+                values={{
+                  oldVersion: VERSION_NAME[version] || version,
+                  currentVersion: VERSION_NAME[CURRENT_VERSION],
+                  a: content => <a href={`/${locale}/${CURRENT_VERSION}/kasegi/${type}/${scope}`}>{content}</a>
+                }}
+              />
             </blockquote>
           )}
           {comparedSkillData && (
@@ -103,6 +109,11 @@ class KasegiPage extends React.Component {
               />
             </div>
           )}
+          {kasegiData && kasegiData.updatedAt && (
+            <div style={styles.updatedAt}>
+              <FormattedMessage id="skill.updatedAt" values={{ date: kasegiData.updatedAt }} />
+            </div>
+          )}
         </div>
       </div>
     );
@@ -126,6 +137,9 @@ const styles = {
     fontSize: 14,
     textAlign: "center",
     marginBottom: 5
+  },
+  updatedAt: {
+    marginBottom: 20
   }
 };
 

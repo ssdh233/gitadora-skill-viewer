@@ -41,6 +41,7 @@ const GET_KASEGI = gql`
       type
       scope
       count
+      updatedAt
       hot {
         ...KasegiRecord
       }
