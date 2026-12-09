@@ -339,7 +339,8 @@ function drawTable(ctx, { caption, point, data, type, labels, palette, compared 
  * @param {string} p.playerName
  * @param {{hot: {point, data}, other: {point, data}}} p.skill
  * @param {string} p.updateDate
- * @param {{song, level, achieve, skill}} [p.labels]  table headers in the page's language
+ * @param {{song, level, achieve, skill, updatedAt}} [p.labels]  table headers and the
+ *   footer ("Updated at <date>", date included) in the page's language
  * @param {"dark"|"light"} [p.theme]  follows the site's theme
  * @param {boolean} [p.compared]  compared with a saved skill: items carry `compare`
  */
@@ -407,7 +408,7 @@ export function renderSkillImage({
   ctx.textAlign = "left";
   ctx.font = font(13);
   ctx.fillStyle = palette.footer;
-  ctx.fillText(`Updated at ${updateDate}`, PADDING, y + footerHeight / 2);
+  ctx.fillText(labels.updatedAt || `Updated at ${updateDate}`, PADDING, y + footerHeight / 2);
   ctx.textAlign = "right";
   ctx.font = font(16, 700);
   ctx.fillStyle = palette.heading;
