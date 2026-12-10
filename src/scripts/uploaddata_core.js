@@ -9,6 +9,10 @@ import { APP_VERSION, NO_EAM_PATH_VERSIONS } from "../constants";
 async function main(TARGET_DOMAIN, SCRIPT_DOMAIN, VERSION) {
   console.log(`Running script ${APP_VERSION}`);
 
+  // Must run before the first await: document.currentScript is only set while
+  // the script is being evaluated.
+  const legacyScriptFile = getLegacyScriptFile();
+
   Sentry.init({
     dsn: "https://6d26c7e100a84ae2ae01f54719c5ca19@o912155.ingest.sentry.io/5848955",
     integrations: [new Integrations.BrowserTracing()],
@@ -27,6 +31,13 @@ async function main(TARGET_DOMAIN, SCRIPT_DOMAIN, VERSION) {
       alert(
         "コナミ様のサイト(http://p.eagate.573.jp/)で行ってください。\n\n请在Konami的官方网站(http://p.eagate.573.jp/)上点击书签。\n\nPlease make sure you are on Konami official site(http://p.eagate.573.jp/)."
       );
+      return;
+    }
+
+    if (legacyScriptFile) {
+      // Old bookmarklets load this script from herokuapp.com, which will go
+      // away. Offer the new bookmarklet to copy and do not upload from here.
+      showLegacyBookmarkletDialog(legacyScriptFile);
       return;
     }
 
@@ -256,6 +267,191 @@ async function main(TARGET_DOMAIN, SCRIPT_DOMAIN, VERSION) {
       console.error(`${request.responseText}\n\nstatus: ${status}`);
       postError(`${url}\n\n${request.responseText}\n\nstatus: ${status}`);
     };
+  }
+}
+
+const LEGACY_SCRIPT_HOST = "//gitadora-skill-viewer.herokuapp.com/js/";
+
+// Returns the script file name (e.g. "uploaddata_latest.js") when this script
+// was loaded by an old bookmarklet from herokuapp.com, otherwise null.
+function getLegacyScriptFile() {
+  const current = document.currentScript && document.currentScript.src;
+  const src =
+    current && current.includes(LEGACY_SCRIPT_HOST)
+      ? current
+      : (document.querySelector(`script[src*="${LEGACY_SCRIPT_HOST}"]`) || {}).src;
+  if (!src) return null;
+  const match = src.match(/\/js\/(uploaddata_[\w]+\.js)/);
+  return match ? match[1] : "uploaddata_latest.js";
+}
+
+const LEGACY_DIALOG_TEXT = {
+  ja: {
+    message:
+      "このブックマークレットは古くなったため、もう使えません。下のスクリプトをコピーして、ブックマークの URL を置き換えてください。",
+    copy: "コピー",
+    close: "閉じる",
+    copied: "コピーしました",
+    copyFailed: "コピーできませんでした。手動でコピーしてください"
+  },
+  zh: {
+    message: "您的书签已过期，无法再使用。请复制下面的脚本，替换书签的网址。",
+    copy: "复制",
+    close: "关闭",
+    copied: "已复制",
+    copyFailed: "复制失败，请手动复制"
+  },
+  en: {
+    message:
+      "Your bookmarklet is outdated and no longer works. Copy the script below and replace your bookmark's URL with it.",
+    copy: "Copy",
+    close: "Close",
+    copied: "Copied",
+    copyFailed: "Copy failed. Please copy it manually."
+  },
+  ko: {
+    message: "북마클릿이 오래되어 더 이상 사용할 수 없습니다. 아래 스크립트를 복사해서 북마크의 URL을 바꿔 주세요.",
+    copy: "복사",
+    close: "닫기",
+    copied: "복사했습니다",
+    copyFailed: "복사하지 못했습니다. 직접 복사해 주세요"
+  }
+};
+
+const LEGACY_DIALOG_LANGUAGES = [
+  ["ja", "日本語"],
+  ["zh", "中文"],
+  ["en", "English"],
+  ["ko", "한국어"]
+];
+
+// Picks ja / zh / en / ko from the browser's language settings (English if none match).
+function getBrowserLanguage() {
+  const languages = (navigator.languages && navigator.languages.length && navigator.languages) || [
+    navigator.language || ""
+  ];
+  for (const language of languages) {
+    const code = String(language)
+      .toLowerCase()
+      .split("-")[0];
+    if (LEGACY_DIALOG_TEXT[code]) return code;
+  }
+  return "en";
+}
+
+// Shows a dialog on the page with the new bookmarklet, a copy button and a
+// link to the top page. Resolves when the dialog is closed.
+function showLegacyBookmarkletDialog(scriptFile) {
+  const bookmarklet = `javascript:void(!function(d){var s=d.createElement('script');s.type='text/javascript';s.src='//gsv.fun/js/${scriptFile}';d.head.appendChild(s);}(document));`;
+
+  return new Promise(resolve => {
+    let language = getBrowserLanguage();
+    let copyResult = null; // null | "copied" | "copyFailed"
+
+    const overlay = document.createElement("div");
+    overlay.style.cssText =
+      "position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;font-family:sans-serif;";
+
+    const box = document.createElement("div");
+    box.style.cssText =
+      "background:#fff;color:#222;width:min(480px,92vw);max-height:90vh;overflow:auto;padding:16px;border-radius:8px;box-sizing:border-box;font-size:14px;line-height:1.5;text-align:left;";
+
+    const languageBar = document.createElement("div");
+    languageBar.style.cssText = "display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;margin-bottom:8px;";
+    const languageButtons = LEGACY_DIALOG_LANGUAGES.map(([code, label]) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = label;
+      button.addEventListener("click", () => {
+        language = code;
+        render();
+      });
+      languageBar.append(button);
+      return [code, button];
+    });
+
+    const message = document.createElement("div");
+    message.style.cssText = "margin-bottom:12px;";
+
+    const textarea = document.createElement("textarea");
+    textarea.readOnly = true;
+    textarea.value = bookmarklet;
+    textarea.style.cssText =
+      "display:block;width:100%;height:80px;box-sizing:border-box;font-family:monospace;font-size:12px;margin-bottom:8px;";
+
+    const homeLink = document.createElement("a");
+    homeLink.target = "_blank";
+    homeLink.rel = "noopener";
+    homeLink.textContent = "https://gsv.fun";
+    homeLink.style.cssText = "display:inline-block;color:#1976d2;margin-bottom:8px;";
+
+    const status = document.createElement("div");
+    status.style.cssText = "min-height:1.5em;margin-bottom:8px;";
+
+    const buttons = document.createElement("div");
+    buttons.style.cssText = "display:flex;gap:8px;justify-content:flex-end;";
+
+    const copyButton = makeButton(true);
+    const closeButton = makeButton(false);
+
+    copyButton.addEventListener("click", async () => {
+      copyResult = (await copyText(textarea)) ? "copied" : "copyFailed";
+      render();
+    });
+    closeButton.addEventListener("click", () => {
+      overlay.remove();
+      resolve();
+    });
+
+    buttons.append(copyButton, closeButton);
+    box.append(languageBar, message, textarea, homeLink, status, buttons);
+    overlay.append(box);
+    render();
+    document.body.append(overlay);
+
+    function render() {
+      const text = LEGACY_DIALOG_TEXT[language];
+      message.textContent = text.message;
+      homeLink.href = `https://gsv.fun/${language}`;
+      copyButton.textContent = text.copy;
+      closeButton.textContent = text.close;
+      status.textContent = copyResult ? text[copyResult] : "";
+      status.style.color = copyResult === "copyFailed" ? "#c62828" : "#2e7d32";
+      languageButtons.forEach(([code, button]) => {
+        const active = code === language;
+        button.style.cssText = `padding:2px 8px;font-size:12px;border-radius:4px;cursor:pointer;border:1px solid #1976d2;${
+          active ? "background:#1976d2;color:#fff;" : "background:#fff;color:#1976d2;"
+        }`;
+      });
+    }
+  });
+
+  function makeButton(primary) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.style.cssText = `padding:8px 12px;font-size:14px;border-radius:4px;cursor:pointer;border:1px solid #1976d2;${
+      primary ? "background:#1976d2;color:#fff;" : "background:#fff;color:#1976d2;"
+    }`;
+    return button;
+  }
+
+  async function copyText(textarea) {
+    textarea.focus();
+    textarea.select();
+    textarea.setSelectionRange(0, textarea.value.length);
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(textarea.value);
+        return true;
+      }
+    } catch (e) {
+      // fall through to execCommand
+    }
+    try {
+      return document.execCommand("copy");
+    } catch (e) {
+      return false;
+    }
   }
 }
 
