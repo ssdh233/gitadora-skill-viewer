@@ -8,6 +8,7 @@
     "desc": "一个从konami的官方网站上获取skill数据，用来保存、分享的网站。",
     "info": {
       "title": "通知",
+      "content2": "书签脚本已更新。如果您保存的脚本中包含“herokuapp.com”，那是旧脚本，近期将无法使用。请在下方的“使用方法”中重新添加新的脚本。（运行旧脚本时会显示提示，但仍可以照常上传）",
       "content0": "对应了新版本GALAXY WAVE DELTA。",
       "content1": "新增了把skill表生成图片并分享到X的功能。（<a href='https://x.com/gsvfunsite/status/2130187490820817206' target='_blank' rel='noreferrer'>详情</a>）"
     }
