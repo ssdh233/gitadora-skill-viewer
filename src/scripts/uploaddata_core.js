@@ -286,36 +286,40 @@ function getLegacyScriptFile() {
 
 const LEGACY_DIALOG_TEXT = {
   ja: {
+    title: "ブックマークレットの更新",
     message:
       "このブックマークレットは古いため、近いうちに使えなくなります。下のスクリプトをコピーして、ブックマークの URL を置き換えてください。\n\n「閉じる」を押すと、今回のアップロードはこのまま続きます。",
     copy: "コピー",
     close: "閉じる",
-    copied: "コピーしました",
-    copyFailed: "コピーできませんでした。手動でコピーしてください"
+    copied: "クリップボードにコピーしました。",
+    copyFailed: "コピーできませんでした。手動でコピーしてください。"
   },
   zh: {
+    title: "更新书签",
     message:
       "您的书签已过时，近期将无法使用。请复制下面的脚本，替换书签的网址。\n\n点击「关闭」后，本次上传将照常继续。",
     copy: "复制",
     close: "关闭",
-    copied: "已复制",
-    copyFailed: "复制失败，请手动复制"
+    copied: "已复制到剪贴板。",
+    copyFailed: "复制失败，请手动复制。"
   },
   en: {
+    title: "Update your bookmarklet",
     message:
       'Your bookmarklet is outdated and will stop working soon. Copy the script below and replace your bookmark\'s URL with it.\n\nPress "Close" to continue this upload as usual.',
     copy: "Copy",
     close: "Close",
-    copied: "Copied",
+    copied: "Copied to clipboard.",
     copyFailed: "Copy failed. Please copy it manually."
   },
   ko: {
+    title: "북마클릿 업데이트",
     message:
       "북마클릿이 오래되어 곧 사용할 수 없게 됩니다. 아래 스크립트를 복사해서 북마크의 URL을 바꿔 주세요.\n\n「닫기」를 누르면 이번 업로드는 그대로 계속됩니다.",
     copy: "복사",
     close: "닫기",
-    copied: "복사했습니다",
-    copyFailed: "복사하지 못했습니다. 직접 복사해 주세요"
+    copied: "클립보드에 복사했습니다.",
+    copyFailed: "복사하지 못했습니다. 직접 복사해 주세요."
   }
 };
 
@@ -340,27 +344,54 @@ function getBrowserLanguage() {
   return "en";
 }
 
+// Colors and fonts of gsv.fun (src/theme.js, default theme), inlined because
+// this runs on the e-amusement page.
+const GSV_STYLE = {
+  font: "verdana, sans-serif",
+  titleFont: "Andada, Georgia, serif",
+  text: "#1f1f1f",
+  subHeaderBg: "#313131",
+  scriptBg: "#e3e3e3",
+  link: "#0000EE",
+  error: "#c62828"
+};
+
+// Material "FileCopy" icon, as used next to the scripts on gsv.fun.
+const COPY_ICON_PATH =
+  "M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z";
+
 // Shows a dialog on the page with the new bookmarklet, a copy button and a
 // link to the top page. Resolves when the dialog is closed.
 function showLegacyBookmarkletDialog(scriptFile) {
   const bookmarklet = `javascript:void(!function(d){var s=d.createElement('script');s.type='text/javascript';s.src='//gsv.fun/js/${scriptFile}';d.head.appendChild(s);}(document));`;
+  const S = GSV_STYLE;
+  // Reset what the host page's CSS may set on our elements.
+  const BASE = `margin:0;padding:0;border:0;box-sizing:border-box;font-family:${S.font};color:${S.text};letter-spacing:normal;text-transform:none;`;
 
   return new Promise(resolve => {
     let language = getBrowserLanguage();
     let copyResult = null; // null | "copied" | "copyFailed"
 
-    const overlay = document.createElement("div");
-    overlay.style.cssText =
-      "position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;font-family:sans-serif;";
+    const overlay = el(
+      "div",
+      "position:fixed;inset:0;z-index:2147483647;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;"
+    );
+    const box = el(
+      "div",
+      "background:#fff;width:min(560px,94vw);max-height:90vh;overflow:auto;padding:8px 12px 12px;font-size:14px;line-height:1.5;text-align:left;box-shadow:0 8px 24px rgba(0,0,0,0.3);"
+    );
 
-    const box = document.createElement("div");
-    box.style.cssText =
-      "background:#fff;color:#222;width:min(480px,92vw);max-height:90vh;overflow:auto;padding:16px;border-radius:8px;box-sizing:border-box;font-size:14px;line-height:1.5;text-align:left;";
-
-    const languageBar = document.createElement("div");
-    languageBar.style.cssText = "display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;margin-bottom:8px;";
+    // Header like gsv.fun: site title on the left, languages on the right,
+    // 2px line below.
+    const header = el(
+      "div",
+      "display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:4px 12px;padding-bottom:4px;margin-bottom:10px;border-bottom:2px solid #000;"
+    );
+    const siteTitle = el("div", `font-family:${S.titleFont};font-size:22px;font-weight:bold;line-height:1.2;`);
+    siteTitle.textContent = "Gitadora Skill Viewer";
+    const languageBar = el("div", "display:flex;flex-wrap:wrap;gap:2px 10px;font-size:13px;");
     const languageButtons = LEGACY_DIALOG_LANGUAGES.map(([code, label]) => {
-      const button = document.createElement("button");
+      const button = el("button");
       button.type = "button";
       button.textContent = label;
       button.addEventListener("click", () => {
@@ -370,70 +401,91 @@ function showLegacyBookmarkletDialog(scriptFile) {
       languageBar.append(button);
       return [code, button];
     });
+    header.append(siteTitle, languageBar);
 
-    const message = document.createElement("div");
-    message.style.cssText = "margin-bottom:12px;white-space:pre-line;";
+    // Section bar like the collapsible headers on the top page.
+    const sectionTitle = el(
+      "div",
+      `background:${S.subHeaderBg};color:#fff;font-weight:bold;font-size:16px;height:32px;line-height:32px;padding:0 6px;margin-bottom:10px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;`
+    );
 
-    const textarea = document.createElement("textarea");
+    const message = el("div", "white-space:pre-line;margin-bottom:4px;");
+
+    // Script box like the ones under "How to use".
+    const scriptBox = el(
+      "div",
+      `display:flex;align-items:center;background:${S.scriptBg};border-radius:6px;margin:12px 0 4px;`
+    );
+    const textarea = el(
+      "textarea",
+      "display:block;flex:1;min-width:0;height:72px;padding:12px 0 12px 12px;background:transparent;font-size:11px;font-family:inherit;line-height:1.5;resize:none;outline:none;word-break:break-all;overflow:auto;"
+    );
     textarea.readOnly = true;
     textarea.value = bookmarklet;
-    textarea.style.cssText =
-      "display:block;width:100%;height:80px;box-sizing:border-box;font-family:monospace;font-size:12px;margin-bottom:8px;";
-
-    const homeLink = document.createElement("a");
-    homeLink.target = "_blank";
-    homeLink.rel = "noopener";
-    homeLink.textContent = "https://gsv.fun";
-    homeLink.style.cssText = "display:inline-block;color:#1976d2;margin-bottom:8px;";
-
-    const status = document.createElement("div");
-    status.style.cssText = "min-height:1.5em;margin-bottom:8px;";
-
-    const buttons = document.createElement("div");
-    buttons.style.cssText = "display:flex;gap:8px;justify-content:flex-end;";
-
-    const copyButton = makeButton(true);
-    const closeButton = makeButton(false);
-
+    textarea.addEventListener("focus", () => textarea.select());
+    const copyButton = el(
+      "button",
+      "flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0 4px;border-radius:50%;background:transparent;cursor:pointer;"
+    );
+    copyButton.type = "button";
+    copyButton.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="display:block;fill:${S.text}"><path d="${COPY_ICON_PATH}"></path></svg>`;
+    copyButton.addEventListener("mouseenter", () => (copyButton.style.background = "rgba(0,0,0,0.06)"));
+    copyButton.addEventListener("mouseleave", () => (copyButton.style.background = "transparent"));
     copyButton.addEventListener("click", async () => {
       copyResult = (await copyText(textarea)) ? "copied" : "copyFailed";
       render();
     });
+    scriptBox.append(textarea, copyButton);
+
+    const status = el("div", "min-height:1.5em;font-size:13px;margin-bottom:8px;");
+
+    const footer = el("div", "display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;");
+    const homeLink = el("a", `color:${S.link};text-decoration:underline;`);
+    homeLink.target = "_blank";
+    homeLink.rel = "noopener";
+    homeLink.textContent = "gsv.fun";
+    const closeButton = el(
+      "button",
+      `background:${S.subHeaderBg};color:#fff;font-weight:bold;font-size:14px;padding:8px 20px;border-radius:4px;cursor:pointer;`
+    );
+    closeButton.type = "button";
     closeButton.addEventListener("click", () => {
       overlay.remove();
       resolve();
     });
+    footer.append(homeLink, closeButton);
 
-    buttons.append(copyButton, closeButton);
-    box.append(languageBar, message, textarea, homeLink, status, buttons);
+    box.append(header, sectionTitle, message, scriptBox, status, footer);
     overlay.append(box);
     render();
     document.body.append(overlay);
+    // Show the whole script without scrolling (it wraps to more lines on phones).
+    textarea.style.height = `${textarea.scrollHeight}px`;
 
     function render() {
       const text = LEGACY_DIALOG_TEXT[language];
+      box.lang = language;
+      sectionTitle.textContent = text.title;
       message.textContent = text.message;
       homeLink.href = `https://gsv.fun/${language}`;
-      copyButton.textContent = text.copy;
+      copyButton.title = text.copy;
+      copyButton.setAttribute("aria-label", text.copy);
       closeButton.textContent = text.close;
       status.textContent = copyResult ? text[copyResult] : "";
-      status.style.color = copyResult === "copyFailed" ? "#c62828" : "#2e7d32";
+      status.style.color = copyResult === "copyFailed" ? S.error : S.text;
       languageButtons.forEach(([code, button]) => {
         const active = code === language;
-        button.style.cssText = `padding:2px 8px;font-size:12px;border-radius:4px;cursor:pointer;border:1px solid #1976d2;${
-          active ? "background:#1976d2;color:#fff;" : "background:#fff;color:#1976d2;"
+        button.style.cssText = `${BASE}background:transparent;cursor:pointer;font-size:13px;line-height:1.5;${
+          active ? "font-weight:bold;text-decoration:none;" : `color:${S.link};text-decoration:underline;`
         }`;
       });
     }
   });
 
-  function makeButton(primary) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.style.cssText = `padding:8px 12px;font-size:14px;border-radius:4px;cursor:pointer;border:1px solid #1976d2;${
-      primary ? "background:#1976d2;color:#fff;" : "background:#fff;color:#1976d2;"
-    }`;
-    return button;
+  function el(tag, css = "") {
+    const node = document.createElement(tag);
+    node.style.cssText = BASE + css;
+    return node;
   }
 
   async function copyText(textarea) {
