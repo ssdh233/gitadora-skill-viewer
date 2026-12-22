@@ -46,6 +46,27 @@ const server = new ApolloServer({
 });
 server.applyMiddleware({ app });
 
+// robots.txt: keep crawlers off the expensive server-rendered pages.
+// Kasegi pages of the current version stay crawlable (they are in sitemap.xml).
+app.get("/robots.txt", (req, res) => {
+  const { CURRENT_VERSION } = require("./src/constants");
+  res.type("text/plain");
+  res.setHeader("Cache-Control", "public, max-age=86400");
+  res.send(
+    [
+      "User-agent: *",
+      "Crawl-delay: 10",
+      "Disallow: /graphql",
+      "Disallow: /*?",
+      `Allow: /*/${CURRENT_VERSION}/kasegi/`,
+      "Disallow: /*/kasegi/",
+      "",
+      "Sitemap: https://gsv.fun/sitemap.xml",
+      ""
+    ].join("\n")
+  );
+});
+
 // the User Voice page was removed; send old links to the top page
 app.get("/:locale(en|ja|zh-tw|zh|ko)/uservoice", (req, res) => {
   res.redirect(301, `/${req.params.locale}`);
