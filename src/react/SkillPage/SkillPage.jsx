@@ -138,7 +138,9 @@ function SkillPage(props) {
               song: formatMessage({ id: "skill.songName" }),
               level: formatMessage({ id: "skill.level" }),
               achieve: formatMessage({ id: "skill.achieve" }),
-              skill: formatMessage({ id: "skill.skillPoint" })
+              skill: formatMessage({ id: "skill.skillPoint" }),
+              // same text as the date under the table
+              updatedAt: formatMessage({ id: "skill.updatedAt" }, { date: updateDate })
             }
           }}
         />
@@ -187,7 +189,9 @@ function SkillPage(props) {
         />
       )}
       <BottomDiv>
-        <span>Updated at {updateDate}</span>
+        <span>
+          <FormattedMessage id="skill.updatedAt" values={{ date: updateDate }} />
+        </span>
         <Link to={`/${locale}`}>
           <FormattedMessage id="skill.aboutGsv" />
         </Link>
@@ -269,9 +273,15 @@ function SkillPage(props) {
                   </caption>
                   <thead>
                     <tr>
-                      <SavedListTableTh>No.</SavedListTableTh>
-                      <SavedListTableTh>SKILL</SavedListTableTh>
-                      <SavedListTableTh>DATE</SavedListTableTh>
+                      <SavedListTableTh>
+                        <FormattedMessage id="skill.savedListNo" />
+                      </SavedListTableTh>
+                      <SavedListTableTh>
+                        <FormattedMessage id="skill.savedListSkill" />
+                      </SavedListTableTh>
+                      <SavedListTableTh>
+                        <FormattedMessage id="skill.savedListDate" />
+                      </SavedListTableTh>
                       <SavedListTableTh />
                     </tr>
                   </thead>

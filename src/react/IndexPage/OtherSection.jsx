@@ -63,8 +63,12 @@ function OtherSection(props) {
                 zIndex: 1
               }}
             >
-              <MuiListSubHeader component="div">Drum</MuiListSubHeader>
-              <MuiListSubHeader component="div">Guitar</MuiListSubHeader>
+              <MuiListSubHeader component="div">
+                <FormattedMessage id="menu.drum" />
+              </MuiListSubHeader>
+              <MuiListSubHeader component="div">
+                <FormattedMessage id="menu.guitar" />
+              </MuiListSubHeader>
             </div>
             <div
               style={{
@@ -141,7 +145,9 @@ function OtherSection(props) {
         {"★"}
         <FormattedMessage id="other.voice.title" />
         {"："}
-        <Link to={`${locale}/uservoice`}>User Voice</Link>
+        <a href="https://x.com/gsvfunsite" target="_blank" rel="noreferrer noopener">
+          X (@gsvfunsite)
+        </a>
       </p>
       <p>
         <FormattedMessage id="other.voice.desc1" />

@@ -16,6 +16,7 @@ import { DOMParser } from "xmldom";
 
 import jaMessages from "../locales/ja/common.json";
 import zhMessages from "../locales/zh/common.json";
+import zhTwMessages from "../locales/zh-tw/common.json";
 import enMessages from "../locales/en/common.json";
 import koMessages from "../locales/ko/common.json";
 
@@ -45,6 +46,7 @@ function readBundleFileNameFromManifest() {
 const messages = {
   ja: flatten(jaMessages),
   zh: flatten(zhMessages),
+  "zh-tw": flatten(zhTwMessages),
   en: flatten(enMessages),
   ko: flatten(koMessages)
 };

@@ -1,5 +1,7 @@
 require("dotenv").config();
 const path = require("path");
+const webpack = require("webpack");
+const getAppVersion = require("./appVersion");
 const CompressionPlugin = require("compression-webpack-plugin");
 const ManifestPlugin = require("webpack-manifest-plugin");
 
@@ -57,6 +59,7 @@ const clientConfig = {
     fs: "empty"
   },
   plugins: [
+    new webpack.DefinePlugin({ __APP_VERSION__: JSON.stringify(getAppVersion()) }),
     !isDevelopment &&
       new CompressionPlugin({
         asset: "[path].gz[query]",

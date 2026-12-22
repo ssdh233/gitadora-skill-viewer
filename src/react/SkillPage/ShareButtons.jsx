@@ -59,7 +59,7 @@ function ShareButtons({ shareText, fileName, imageParams, compareKey = "" }) {
 
   // Changes when the page shows another player / part / language / theme
   const keyFor = theme =>
-    `${fileName}|${imageParams.updateDate}|${shareText}|${imageParams.labels.song}|${compareKey}|${theme}`;
+    `${fileName}|${imageParams.updateDate}|${shareText}|${imageParams.labels.song}|${imageParams.labels.updatedAt}|${compareKey}|${theme}`;
   const imageKey = keyFor(imageTheme);
   const ready = image && image.key === imageKey ? image : null;
 

@@ -6,9 +6,6 @@ const { CURRENT_VERSION, ALL_VERSIONS } = require("../constants");
 const sitemapSource = [
   {
     path: ""
-  },
-  {
-    path: "/uservoice"
   }
 ]
   .concat(
@@ -48,7 +45,7 @@ const siteMapJs = {
     url: sitemapSource.map(source => {
       let result = {
         loc: `http://gsv.fun/ja${source.path}`,
-        "xhtml:link": ["ja", "en", "zh", "ko"].map(lang => ({
+        "xhtml:link": ["ja", "en", "zh", "zh-tw", "ko"].map(lang => ({
           _attributes: {
             rel: "alternate",
             hreflang: lang,
@@ -74,4 +71,5 @@ const sitemapXML = convert.js2xml(siteMapJs, {
   compact: true
 });
 
-fs.writeFileSync("sitemap.xml", sitemapXML);
+// served by express.static("src/public") as /sitemap.xml
+fs.writeFileSync("src/public/sitemap.xml", sitemapXML);

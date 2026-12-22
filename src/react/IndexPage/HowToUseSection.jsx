@@ -8,6 +8,8 @@ import styled, { withTheme } from "styled-components";
 import { Alert } from "@material-ui/lab";
 import { Button, Dialog, DialogActions, DialogContent, DialogContentText } from "@material-ui/core";
 
+const OFFICIAL_SITE_URL = "https://p.eagate.573.jp/";
+
 function HowToUse(props) {
   const { theme } = props;
 
@@ -15,13 +17,9 @@ function HowToUse(props) {
 
   return (
     <>
-      <p>{<FormattedMessage id="how.upload.step1.desc" defaultMessage="1.ブックマークに下記のスクリプトを登録" />}</p>
-      <MuiAlert severity="warning">
-        <FormattedHTMLMessage
-          id="how.upload.step1.remark"
-          defaultMessage="一部のブラウザ（safari、スマホのchromeとか）ではブックマークの新規作成ができませんが、とりあえず何かのウェブサイトをブックマークに登録して、登録したブックマークを編集して、スクリプトをURLアドレスのところに置き換えてもOKです。"
-        />
-      </MuiAlert>
+      <p>
+        <FormattedMessage id="how.upload.step1.desc" />
+      </p>
       <BookmarkletScript />
       <LazyLoad height={532}>
         <ImageContainer style={{ marginTop: 20 }}>
@@ -44,8 +42,23 @@ function HowToUse(props) {
           </ImageDesc>
         </ImageContainer>
       </LazyLoad>
+      <MuiAlert severity="warning">
+        <FormattedHTMLMessage id="how.upload.step1.remark" />
+      </MuiAlert>
       <p>
-        <FormattedHTMLMessage id="how.upload.step2.desc" />
+        <FormattedMessage
+          id="how.upload.step2.desc"
+          values={{
+            // the link is nested inside <b>/<strong>, so they receive multiple chunks
+            b: (...chunks) => React.createElement("b", null, ...chunks),
+            strong: (...chunks) => React.createElement("strong", null, ...chunks),
+            a: content => (
+              <a href={OFFICIAL_SITE_URL} target="_blank" rel="noreferrer">
+                {content}
+              </a>
+            )
+          }}
+        />
       </p>
       <LazyLoad height={451}>
         <ImageContainer>
@@ -66,57 +79,71 @@ function HowToUse(props) {
       <MuiAlert severity="warning">
         <FormattedMessage
           id="how.upload.step2.androidWorkaround"
-          defaultMessage="ブックマークをクリックして反応がなかった場合、お持ちのデバイス（特にAndroid機種が多い）はブックマークでのスクリプト実行をサポートしていない可能性があります。その場合は<steps>123</steps>という方法もあります。（<a>画像による説明 thanks@beit_soldier</a>）"
           values={{
             a: content => (
-              <a href="https://twitter.com/beit_soldier/status/1384890899033825281" target="_blank" rel="noreferrer">
+              <a href="https://x.com/gsvfunsite/status/1857791941779533921" target="_blank" rel="noreferrer">
                 {content}
               </a>
             ),
-            code: content => <code>{content}</code>,
             steps: () => (
               <ol>
                 <li>
-                  <FormattedMessage
-                    id="how.upload.step2.androidWorkaroundStep1"
-                    defaultMessage="ギタドラの公式サイトにアクセスする"
-                  />
+                  <FormattedMessage id="how.upload.step2.addressBarStep1" />
                 </li>
                 <li>
-                  <FormattedMessage
-                    id="how.upload.step2.androidWorkaroundStep2"
-                    defaultMessage="上のスクリプトをブラウザのアドレスバーにコピーする"
-                  />
+                  <FormattedMessage id="how.upload.step2.addressBarStep2" />
                 </li>
                 <li>
-                  <FormattedMessage
-                    id="how.upload.step2.androidWorkaroundStep3"
-                    defaultMessage="<code>javascript:</code>を先頭に追加する<question>?</question>"
-                    values={{
-                      question: () => (
-                        <HelpOutlineIcon
-                          style={{
-                            fontSize: 16,
-                            cursor: "pointer",
-                            color: theme.link
-                          }}
-                          onClick={() => setShowDialog(true)}
-                        />
-                      ),
-                      code: content => <code>{content}</code>
-                    }}
-                  />
-                </li>
-                <li>
-                  <FormattedMessage
-                    id="how.upload.step2.androidWorkaroundStep4"
-                    defaultMessage="エンターキーを押して実行する"
-                  />
+                  <FormattedMessage id="how.upload.step2.addressBarStep3" />
                 </li>
               </ol>
             )
           }}
         />
+        <Fallback>
+          <FormattedMessage
+            id="how.upload.step2.androidWorkaroundFallback"
+            values={{
+              a: content => (
+                <a href="https://twitter.com/beit_soldier/status/1384890899033825281" target="_blank" rel="noreferrer">
+                  {content}
+                </a>
+              ),
+              code: content => <code>{content}</code>,
+              steps: () => (
+                <ol>
+                  <li>
+                    <FormattedMessage id="how.upload.step2.androidWorkaroundStep1" />
+                  </li>
+                  <li>
+                    <FormattedMessage id="how.upload.step2.androidWorkaroundStep2" />
+                  </li>
+                  <li>
+                    <FormattedMessage
+                      id="how.upload.step2.androidWorkaroundStep3"
+                      values={{
+                        question: () => (
+                          <HelpOutlineIcon
+                            style={{
+                              fontSize: 16,
+                              cursor: "pointer",
+                              color: theme.link
+                            }}
+                            onClick={() => setShowDialog(true)}
+                          />
+                        ),
+                        code: content => <code>{content}</code>
+                      }}
+                    />
+                  </li>
+                  <li>
+                    <FormattedMessage id="how.upload.step2.androidWorkaroundStep4" />
+                  </li>
+                </ol>
+              )
+            }}
+          />
+        </Fallback>
       </MuiAlert>
       <p>
         <FormattedHTMLMessage id="how.upload.step3.desc" />
@@ -156,6 +183,10 @@ const MuiAlert = styled(Alert)`
       margin: 12px;
     }
   }
+`;
+
+const Fallback = styled.div`
+  margin-top: 12px;
 `;
 
 const ImageContainer = styled.div`

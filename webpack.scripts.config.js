@@ -1,5 +1,6 @@
 const webpack = require("webpack");
 const path = require("path");
+const getAppVersion = require("./appVersion");
 const { ON_SERVICE_VERSIONS, CURRENT_VERSION } = require("./src/constants");
 
 const DIST_DIR = path.resolve(__dirname, "src/public/js");
@@ -31,6 +32,7 @@ var createScriptsConfig = (version, flag) => ({
   },
   plugins: [
     new webpack.DefinePlugin({
+      __APP_VERSION__: JSON.stringify(getAppVersion()),
       "process.env.TARGET_DOMAIN":
         flag === "local"
           ? '"http://127.0.0.1:5000"'

@@ -90,8 +90,8 @@ function IndexPage(props) {
           </li>
           <li>
             <FormattedHTMLMessage
-              id="intro.info.content2"
-              defaultMessage="gsv.funの<a href='https://twitter.com/gsvfunsite'>ツイッターアカウント</a>を作りました。フォローしていただけると嬉しいです"
+              id="intro.info.content1"
+              defaultMessage="スキル表を画像にしてXで共有できる機能を追加しました。（<a href='https://x.com/gsvfunsite/status/2130187490820817206' target='_blank' rel='noreferrer'>詳しくはこちら</a>）"
             />
           </li>
         </ul>

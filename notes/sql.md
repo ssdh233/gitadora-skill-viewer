@@ -3,6 +3,13 @@
 ALTER TABLE kasegi ADD COLUMN count int;
 ```
 
+### add updated_at column for kasegi tables (2026-12)
+Run before deploying the code that writes it (the cron jobs set it on every update).
+```sql
+ALTER TABLE kasegi ADD COLUMN updated_at timestamptz;
+ALTER TABLE kasegi_new ADD COLUMN updated_at timestamptz;
+```
+
 ### sharedSongs table bugfix
 ```sql
 alter table shared_songs drop constraint shared_songs_pkey;
