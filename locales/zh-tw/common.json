@@ -8,7 +8,7 @@
     "desc": "一個從KONAMI官方網站取得skill資料，用來記錄skill的進度、並與其他玩家分享skill表的網站。",
     "info": {
       "title": "公告",
-      "content0": "已支援新版本GALAXY WAVE DELTA。",
+      "content2": "書籤腳本已更新。如果上傳時出現更新書籤的提示，請依照提示重新加入新的腳本。舊腳本近期將無法使用。",
       "content1": "新增將skill表生成圖片並分享到X的功能。（<a href='https://x.com/gsvfunsite/status/2130187490820817206' target='_blank' rel='noreferrer'>詳情</a>）"
     }
   },

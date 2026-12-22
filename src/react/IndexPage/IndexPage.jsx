@@ -86,7 +86,10 @@ function IndexPage(props) {
         <h3>{<FormattedMessage id="intro.info.title" defaultMessage="お知らせ" />}</h3>
         <ul>
           <li>
-            <FormattedHTMLMessage id="intro.info.content0" defaultMessage="GALAXY WAVEに対応しました。" />
+            <FormattedHTMLMessage
+              id="intro.info.content2"
+              defaultMessage="ブックマークレットのスクリプトを変更しました。アップロードの時に「ブックマークレットの更新」の案内が表示された場合は、案内に従って新しいスクリプトを登録し直してください。古いスクリプトは近いうちに使えなくなります。"
+            />
           </li>
           <li>
             <FormattedHTMLMessage

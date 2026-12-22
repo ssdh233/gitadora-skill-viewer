@@ -55,7 +55,9 @@ moduleExports.push(createScriptsConfig("latest"));
 moduleExports.push(createScriptsConfig("latest", "dev"));
 moduleExports.push(createScriptsConfig("latest", "local"));
 
-ON_SERVICE_VERSIONS.slice(1).forEach(version => {
+// The current version also gets its own file name (same content as latest),
+// because some saved bookmarklets point at uploaddata_<current version>.js.
+ON_SERVICE_VERSIONS.forEach(version => {
   moduleExports.push(createScriptsConfig(version));
   moduleExports.push(createScriptsConfig(version, "dev"));
   moduleExports.push(createScriptsConfig(version, "local"));
