@@ -88,11 +88,8 @@ function IndexPage(props) {
           <li>
             <FormattedHTMLMessage
               id="intro.info.content2"
-              defaultMessage="ブックマークレットのスクリプトを変更しました。登録しているスクリプトに「herokuapp.com」が含まれている場合は古いスクリプトで、近いうちに使えなくなります。下の「使い方」から新しいスクリプトを登録し直してください。（古いスクリプトを実行すると案内が表示されますが、アップロードはこれまで通りできます）"
+              defaultMessage="ブックマークレットのスクリプトを変更しました。アップロードの時に「ブックマークレットの更新」の案内が表示された場合は、案内に従って新しいスクリプトを登録し直してください。古いスクリプトは近いうちに使えなくなります。"
             />
-          </li>
-          <li>
-            <FormattedHTMLMessage id="intro.info.content0" defaultMessage="GALAXY WAVEに対応しました。" />
           </li>
           <li>
             <FormattedHTMLMessage
