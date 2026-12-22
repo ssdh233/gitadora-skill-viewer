@@ -36,9 +36,8 @@ async function main(TARGET_DOMAIN, SCRIPT_DOMAIN, VERSION) {
 
     if (legacyScriptFile) {
       // Old bookmarklets load this script from herokuapp.com, which will go
-      // away. Offer the new bookmarklet to copy and do not upload from here.
-      showLegacyBookmarkletDialog(legacyScriptFile);
-      return;
+      // away. Offer the new bookmarklet to copy, then upload as usual.
+      await showLegacyBookmarkletDialog(legacyScriptFile);
     }
 
     // get profile data
@@ -288,14 +287,15 @@ function getLegacyScriptFile() {
 const LEGACY_DIALOG_TEXT = {
   ja: {
     message:
-      "このブックマークレットは古くなったため、もう使えません。下のスクリプトをコピーして、ブックマークの URL を置き換えてください。",
+      "このブックマークレットは古いため、近いうちに使えなくなります。下のスクリプトをコピーして、ブックマークの URL を置き換えてください。\n\n「閉じる」を押すと、今回のアップロードはこのまま続きます。",
     copy: "コピー",
     close: "閉じる",
     copied: "コピーしました",
     copyFailed: "コピーできませんでした。手動でコピーしてください"
   },
   zh: {
-    message: "您的书签已过期，无法再使用。请复制下面的脚本，替换书签的网址。",
+    message:
+      "您的书签已过时，近期将无法使用。请复制下面的脚本，替换书签的网址。\n\n点击「关闭」后，本次上传将照常继续。",
     copy: "复制",
     close: "关闭",
     copied: "已复制",
@@ -303,14 +303,15 @@ const LEGACY_DIALOG_TEXT = {
   },
   en: {
     message:
-      "Your bookmarklet is outdated and no longer works. Copy the script below and replace your bookmark's URL with it.",
+      'Your bookmarklet is outdated and will stop working soon. Copy the script below and replace your bookmark\'s URL with it.\n\nPress "Close" to continue this upload as usual.',
     copy: "Copy",
     close: "Close",
     copied: "Copied",
     copyFailed: "Copy failed. Please copy it manually."
   },
   ko: {
-    message: "북마클릿이 오래되어 더 이상 사용할 수 없습니다. 아래 스크립트를 복사해서 북마크의 URL을 바꿔 주세요.",
+    message:
+      "북마클릿이 오래되어 곧 사용할 수 없게 됩니다. 아래 스크립트를 복사해서 북마크의 URL을 바꿔 주세요.\n\n「닫기」를 누르면 이번 업로드는 그대로 계속됩니다.",
     copy: "복사",
     close: "닫기",
     copied: "복사했습니다",
@@ -371,7 +372,7 @@ function showLegacyBookmarkletDialog(scriptFile) {
     });
 
     const message = document.createElement("div");
-    message.style.cssText = "margin-bottom:12px;";
+    message.style.cssText = "margin-bottom:12px;white-space:pre-line;";
 
     const textarea = document.createElement("textarea");
     textarea.readOnly = true;
