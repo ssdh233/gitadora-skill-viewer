@@ -78,9 +78,6 @@ function SkillPage(props) {
     <SkillPageDiv>
       <Helmet>
         <title>{`${title} | ${fullVersionName}`}</title>
-        <meta name="twitter:card" content="summary" />
-        <meta property="og:url" content="gsv.fun" />
-        <meta property="og:title" content={`${title} ${skillPoint} ${skillPointDiff ? `(${skillPointDiff}↑)` : ""}`} />
         <style>{stringStyles}</style>
         <meta name="robots" content="noindex" />
       </Helmet>
@@ -121,7 +118,7 @@ function SkillPage(props) {
           </tbody>
         </ProfileTable>
         <ShareButtons
-          // with the total gain when compared with a saved skill (?c=), like og:title
+          // with the total gain when compared with a saved skill (?c=)
           shareText={`${title} ${skillPoint}${skillPointDiff ? ` (${skillPointDiff}↑)` : ""}`}
           fileName={`gsv_${version}_${playerId}_${type}.png`}
           // the image changes with the comparison (?c=) while the rest stays the same
