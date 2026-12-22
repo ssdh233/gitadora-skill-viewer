@@ -1,5 +1,6 @@
 const { CURRENT_VERSION, CURRENT_VERSION_2 } = require("../constants");
 const pg = require("../modules/pg");
+const pageCache = require("../modules/pageCache");
 
 function isValidSkillData(skillData) {
   return (
@@ -142,6 +143,8 @@ module.exports = {
         }
       }
     }
+    // cached kasegi pages keep showing the old data until they are rendered again
+    pageCache.clear();
   },
   // every day 20:00 UTC = 5:00 JST
   cronSchedule: "0 0 20 * * *"
