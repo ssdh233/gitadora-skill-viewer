@@ -22,6 +22,7 @@ import koMessages from "../locales/ko/common.json";
 
 import htmlTemplate from "./views/htmlTemplate";
 import App from "./react/App.jsx";
+import pageCache from "./modules/pageCache";
 
 // for polyfilling https://github.com/formatjs/react-intl/blob/master/docs/Getting-Started.md#domparser
 global.DOMParser = DOMParser;
@@ -58,6 +59,14 @@ const reactRoute = (req, res) => {
     // set current language to cookie
     const locale = req.params.locale;
     res.cookie("locale", locale);
+
+    const cacheKey = pageCache.cacheKey(req);
+    const cachedHtml = cacheKey && pageCache.get(cacheKey);
+    if (cachedHtml) {
+      res.set("X-Page-Cache", "HIT");
+      res.send(cachedHtml);
+      return;
+    }
 
     // for mui components
     const client = new ApolloClient({
@@ -114,6 +123,10 @@ const reactRoute = (req, res) => {
         styleTags,
         cssForMui
       });
+      if (cacheKey) {
+        if (pageCache.shouldStore(req, client.extract())) pageCache.set(cacheKey, html);
+        res.set("X-Page-Cache", "MISS");
+      }
       res.send(html);
     });
   }
