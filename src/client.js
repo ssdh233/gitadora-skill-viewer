@@ -1,6 +1,6 @@
 import React from "react";
 // eslint-disable-next-line react/no-deprecated
-import { hydrate } from "react-dom";
+import { hydrate, render } from "react-dom";
 import { BrowserRouter } from "react-router-dom";
 import { IntlProvider } from "react-intl";
 import { ApolloProvider } from "@apollo/react-hooks";
@@ -23,7 +23,8 @@ Sentry.init({
   environment: process.env.NODE_ENV
 });
 
-const { locale, messages, initialThemeKey } = JSON.parse(window.App);
+// ssr is false for pages the server sends without rendering (see src/server.js)
+const { locale, messages, initialThemeKey, ssr } = JSON.parse(window.App);
 
 const link = new HttpLink({
   uri: "/graphql"
@@ -35,7 +36,9 @@ const client = new ApolloClient({
   ssrForceFetchDelay: 100
 });
 
-hydrate(
+const mount = ssr === false ? render : hydrate;
+
+mount(
   <ApolloProvider client={client}>
     <IntlProvider locale={locale} messages={messages}>
       <BrowserRouter>
