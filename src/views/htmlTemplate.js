@@ -1,3 +1,7 @@
+// Embeds a string in an inline <script> as a JS string literal. Translations can contain
+// quotes, backticks or backslashes, so they must be escaped or JSON.parse fails in the client.
+const toScriptString = str => JSON.stringify(str).replace(/</g, "\\u003c");
+
 // tags every page needs in <head>, whether it is server-rendered or not
 const commonHead = ({ bundlePath, googleSiteVerfication }) => `
     <link rel="preload" href="https://unpkg.com/react-table@6.8.6/react-table.css" as="style">
@@ -34,7 +38,7 @@ const htmlTemplate = ({
   <body>
     <div id="app">${content}</div>
     <script>
-      window.App=\`${appString}\`;
+      window.App=${toScriptString(appString)};
       window.__APOLLO_STATE__ = ${JSON.stringify(client.extract())};
     </script>
     <script src="${bundlePath}" type="text/javascript"></script>
@@ -59,7 +63,7 @@ export const shellTemplate = ({ appString, bundlePath, googleSiteVerfication, bo
   <body>
     <div id="app"></div>
     <script>
-      window.App=\`${appString}\`;
+      window.App=${toScriptString(appString)};
       window.__APOLLO_STATE__ = {};
     </script>
     <script src="${bundlePath}" type="text/javascript"></script>
